@@ -79,6 +79,8 @@ const securityProofs: Record<
     client: string;
     actionLabel: string;
     actionUrl: string;
+    pdfLabel?: string;
+    pdfUrl?: string;
   }
 > = {
   github: {
@@ -104,12 +106,14 @@ const securityProofs: Record<
   wordpress: {
     src: "/assets/research/wordpress-sqlite-issue-568.png",
     alt: "WordPress SQLite Database Integration Issue #568 Disclosure by arthurrgg8-lgtm",
-    target: "UPSTREAM // WordPress/sqlite-database-integration #568",
-    tag: "SQL-TO-GLOB QUERY TRANSLATION FLAW",
+    target: "UPSTREAM FIXED (v3.2.1) // WordPress/sqlite-database-integration #568 → PR #570",
+    tag: "PATCHED & SHIPPED IN v3.2.1 (COMMIT cd80b1c)",
     assessor: "arthurrgg8-lgtm (LazZy)",
     client: "WordPress Core Community",
     actionLabel: "GITHUB_ADVISORY ↗",
-    actionUrl: "https://github.com/WordPress/sqlite-database-integration/issues/568"
+    actionUrl: "https://github.com/WordPress/sqlite-database-integration/issues/568",
+    pdfLabel: "FULL PROOF PDF ↗",
+    pdfUrl: "/assets/research/wordpress-sqlite-issue-568-fixed-v3.2.1.pdf"
   }
 };
 
@@ -527,7 +531,7 @@ export default function Home() {
                     Hands-on Client Infrastructure &amp; Zero-Day Mitigation
                   </h4>
                   <p className="text-xs sm:text-sm leading-relaxed text-white/65">
-                    Proactive participation in client security across production environments (<span className="text-white font-medium">Manoranjan Ramjham</span>, <span className="text-white font-medium">AI Trial Nepal</span>, <span className="text-white font-medium">Ar. Anushka Khatri</span>). Rapid triage of zero-day runtime disclosures—including the recent Node.js Brotli RCE (<span className="text-[var(--gold)] font-mono text-xs">CVE-2026-111497</span> / Node2Shell) and Next.js 16.4.3 security patches—maintaining a verified zero-vulnerability audit standard.
+                    Proactive participation in client security across production environments (<span className="text-white font-medium">Manoranjan Ramjham</span>, <span className="text-white font-medium">AI Trial Nepal</span>, <span className="text-white font-medium">Ar. Anushka Khatri</span>). Rapid triage of zero-day runtime disclosures—including the recent Node.js Brotli RCE (<span className="text-[var(--gold)] font-mono text-xs">CVE-2026-111497</span> / Node2Shell) and Next.js 16.5.1 security patches—maintaining a verified zero-vulnerability audit standard.
                   </p>
                 </div>
 
@@ -535,13 +539,13 @@ export default function Home() {
                 <div className="rounded-xl sm:rounded-2xl border border-white/5 bg-black/40 p-4 sm:p-5 relative">
                   <div className="flex items-center justify-between font-mono text-[8.5px] sm:text-[9px] text-white/40 mb-2 border-b border-white/5 pb-2">
                     <span className="text-[var(--gold)] uppercase tracking-wider">03 // UPSTREAM SECURITY RESEARCH</span>
-                    <span>PARSER_DIFFERENTIALS</span>
+                    <span className="text-emerald-400 font-bold">FIXED IN v3.2.1 · PR #570</span>
                   </div>
                   <h4 className="text-base sm:text-lg font-semibold text-[var(--cream)] mb-1.5 font-display">
                     WordPress SQLite Core Query Translation Flaw (Issue #568)
                   </h4>
                   <p className="text-xs sm:text-sm leading-relaxed text-white/65 mb-3">
-                    Deep architectural bug hunting in <code className="text-[var(--gold)] text-xs">WordPress/sqlite-database-integration</code>. Identified a subtle SQL-to-GLOB query mis-translation flaw where unescaped <code className="text-white">[</code> characters turn into SQLite character-class brackets, producing silent false-positive and false-negative row mismatches against MySQL <code className="text-white">LIKE</code>.
+                    Deep architectural bug hunting in <code className="text-[var(--gold)] text-xs">WordPress/sqlite-database-integration</code>. Identified a subtle SQL-to-GLOB query mis-translation flaw where unescaped <code className="text-white">[</code> characters turned into SQLite character-class brackets, producing silent false-positive and false-negative row mismatches against MySQL <code className="text-white">LIKE</code>. Patched upstream via <span className="text-emerald-400 font-semibold">PR #570</span> (commit <code className="text-[var(--gold)] text-xs">cd80b1c</code>, single left-to-right pass) and shipped in <span className="text-white font-semibold">v3.2.1</span>.
                   </p>
                   <div className="flex flex-wrap items-center gap-2 font-mono text-[8px] sm:text-[9px]">
                     <button
@@ -557,6 +561,14 @@ export default function Home() {
                     >
                       <span>🐛 View Issue #568 Proof</span>
                     </button>
+                    <a
+                      href="/assets/research/wordpress-sqlite-issue-568-fixed-v3.2.1.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded border border-emerald-400/35 bg-emerald-500/10 text-emerald-300 hover:bg-emerald-500/20 transition-colors"
+                    >
+                      <span>📄 View Full Proof PDF</span>
+                    </a>
                     <a
                       href="https://github.com/WordPress/sqlite-database-integration/issues/568"
                       target="_blank"
@@ -643,14 +655,26 @@ export default function Home() {
                 {/* Footer Telemetry & External Link */}
                 <div className="mt-3 flex flex-wrap items-center justify-between gap-2 px-1 sm:px-2 font-mono text-[7.5px] sm:text-[8px] text-white/50">
                   <span>{securityProofs[securityProofTab].assessor}</span>
-                  <a
-                    href={securityProofs[securityProofTab].actionUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-[var(--gold)] hover:underline flex items-center gap-1"
-                  >
-                    {securityProofs[securityProofTab].actionLabel}
-                  </a>
+                  <div className="flex flex-wrap items-center gap-3">
+                    {securityProofs[securityProofTab].pdfUrl && (
+                      <a
+                        href={securityProofs[securityProofTab].pdfUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-emerald-300 hover:underline flex items-center gap-1"
+                      >
+                        {securityProofs[securityProofTab].pdfLabel}
+                      </a>
+                    )}
+                    <a
+                      href={securityProofs[securityProofTab].actionUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[var(--gold)] hover:underline flex items-center gap-1"
+                    >
+                      {securityProofs[securityProofTab].actionLabel}
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>
@@ -1189,7 +1213,7 @@ export default function Home() {
                     </div>
                     {project.status && (
                       <span className={`rounded-full px-2.5 py-0.5 text-[8.5px] uppercase tracking-wider font-semibold font-mono flex items-center gap-1 border shrink-0 ${
-                        project.status === "Live"
+                        project.status === "Live" || project.status.startsWith("Fixed")
                           ? "border-emerald-500/30 bg-emerald-500/10 text-emerald-400"
                           : project.status === "Audited"
                           ? "border-amber-400/40 bg-amber-400/10 text-amber-300"
@@ -1198,7 +1222,7 @@ export default function Home() {
                           : "border-blue-400/30 bg-blue-400/10 text-blue-400"
                       }`}>
                         <span className={`h-1.5 w-1.5 rounded-full ${
-                          project.status === "Live"
+                          project.status === "Live" || project.status.startsWith("Fixed")
                             ? "bg-emerald-400"
                             : project.status === "Audited"
                             ? "bg-amber-300"
@@ -1233,7 +1257,7 @@ export default function Home() {
                       </h3>
                       {project.status ? (
                         <span className={`hidden md:inline-flex rounded-full px-3 py-1 text-[9px] uppercase tracking-[0.2em] font-semibold font-mono items-center gap-1.5 border transition-all duration-300 ${
-                          project.status === "Live"
+                          project.status === "Live" || project.status.startsWith("Fixed")
                             ? "border-emerald-500/30 bg-emerald-500/5 text-emerald-400"
                             : project.status === "Audited"
                             ? "border-amber-400/40 bg-amber-400/10 text-amber-300"
@@ -1242,7 +1266,7 @@ export default function Home() {
                             : "border-blue-400/30 bg-blue-400/5 text-blue-400"
                         }`}>
                           <span className={`h-1.5 w-1.5 rounded-full ${
-                            project.status === "Live"
+                            project.status === "Live" || project.status.startsWith("Fixed")
                               ? "bg-emerald-400"
                               : project.status === "Audited"
                               ? "bg-amber-300"

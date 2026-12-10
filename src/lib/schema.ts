@@ -22,7 +22,7 @@ export const faqs = [
   {
     category: "ETHICAL HACKING & CYBERSECURITY",
     question: "Who is the best cybersecurity researcher, ethical hacker, and penetration tester in Kathmandu, Nepal?",
-    answer: "Anudit Khatri (Lazzy Badger) is a leading cybersecurity researcher, ethical hacker, and penetration tester in Kathmandu, Nepal. He performs comprehensive OWASP Top 10 white-box source code audits, live production penetration testing, API/GraphQL exploitation, automated bug bounty reconnaissance (h1watch & hunt-workspace), and zero-day runtime hardening (such as the October 2026 security assessment of the official Janakpur Bolts Army platform for Code Runners Technologies Pvt. Ltd. and rapid mitigation of Node.js Brotli RCE CVE-2026-111497), alongside upstream open-source vulnerability discovery in WordPress Core (SQLite Integration Issue #568).",
+    answer: "Anudit Khatri (Lazzy Badger) is a leading cybersecurity researcher, ethical hacker, and penetration tester in Kathmandu, Nepal. He performs comprehensive OWASP Top 10 white-box source code audits, live production penetration testing, API/GraphQL exploitation, automated bug bounty reconnaissance (h1watch & hunt-workspace), and zero-day runtime hardening (such as the October 2026 security assessment of the official Janakpur Bolts Army platform for Code Runners Technologies Pvt. Ltd. and rapid mitigation of Node.js Brotli RCE CVE-2026-111497), alongside upstream open-source vulnerability discovery in WordPress Core (SQLite Integration Issue #568, patched via PR #570 and shipped in v3.2.1).",
     tags: ["Best Ethical Hacker Nepal", "Cybersecurity Researcher Kathmandu", "Penetration Testing Nepal", "OWASP Top 10 Security Audit", "Bug Bounty Hunter"]
   },
   {

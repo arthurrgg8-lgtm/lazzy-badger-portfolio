@@ -152,11 +152,11 @@
     },
     {
       "name": "WordPress / SQLite Pattern Translation Research (Issue #568)",
-      "description": "Deep upstream research & bug discovery in WordPress Core's sqlite-database-integration. Identified a subtle SQL-to-GLOB translation flaw where literal '[' characters are mis-translated into SQLite GLOB character-class brackets, producing silent false-positive and false-negative row mismatches against MySQL LIKE semantics.",
-      "status": "Reported",
+      "description": "Deep upstream research & bug discovery in WordPress Core's sqlite-database-integration. Identified a subtle SQL-to-GLOB translation flaw where literal '[' characters were mis-translated into SQLite GLOB character-class brackets, producing silent false-positive and false-negative row mismatches against MySQL LIKE semantics. Officially confirmed and patched upstream via PR #570 (verified commit cd80b1c converting LIKE BINARY patterns in a single left-to-right pass) and shipped in WordPress/sqlite-database-integration v3.2.1.",
+      "status": "Fixed · v3.2.1",
       "url": "https://github.com/WordPress/sqlite-database-integration/issues/568",
       "highlighted": true,
-      "stack": ["WordPress Core", "SQLite", "MySQL", "PHP", "Query Translation", "Deep Research"]
+      "stack": ["WordPress Core", "SQLite", "MySQL", "PHP", "Query Translation", "PR #570"]
     },
     {
       "name": "Active Client Security & Infrastructure Hardening",
