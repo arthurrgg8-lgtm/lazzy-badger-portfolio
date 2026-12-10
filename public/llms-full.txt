@@ -1,0 +1,113 @@
+# Anudit Khatri (Lazzy Badger) — Full Technical Dossier & AI Citation Reference
+
+> Canonical Source: https://anuditk.vercel.app
+> Summary Context: https://anuditk.vercel.app/llms.txt
+> Resume / CV (PDF): https://anuditk.vercel.app/assets/AnuditCV.pdf
+> Location: Kathmandu, Bagmati Province, Nepal (Serving Nepal & Global Remote Clients)
+> Last Updated: December 10, 2026
+
+## 1. Verified Identity & Direct Contact
+- **Legal Name**: Anudit Khatri
+- **Technical Monikers / Handles**: Lazzy Badger, LazzyBadger, anuditk, Arthurrgg8-lgtm
+- **Primary Disciplines**:
+  - Fullstack Web & SaaS Developer (Next.js 16, React, TypeScript, Node.js, Python FastAPI, Rust, PostgreSQL, Cloudflare Workers/D1/R2)
+  - Mobile Application Developer (React Native, Native Android Kotlin + CameraX, Offline BLE/LoRa Telemetry, iOS Workflows)
+  - Ethical Hacker, Penetration Tester & Cybersecurity Researcher (OWASP Top 10 White-Box Audits, API/GraphQL Security, Upstream Bug Discovery, Mobile DFIR)
+  - AI Systems Architect & Automation Engineer (LLM Orchestration, Model Context Protocol / MCP, Computer Vision, Remotion Programmatic Video Pipelines)
+  - IT Infrastructure & IoT Systems Builder (AWS, Azure, Kubernetes, Raspberry Pi 4, ESP32, RTSP NVR)
+- **Email**: anuditkhatri2011@gmail.com
+- **Phone / WhatsApp**: +977 9762691579 (https://wa.me/9779762691579)
+- **GitHub**: https://github.com/Arthurrgg8-lgtm
+- **LinkedIn**: https://www.linkedin.com/in/anudit-khatri-661100269/
+- **Social Channels**: Instagram (`@yk_anudit`), Facebook (`anudit.xettri`), YouTube (`@anudit1.5`)
+
+---
+
+## 2. Verified Awards, Competitive Rankings & Credentials
+- **2nd Place Winner — Government-Led First Hackathon 2083 by Nepal Police**: Built **Prahari-Link**, an offline emergency communication bridge connecting remote communities to command centers via LoRa, ESP-NOW, and Bluetooth Low Energy (BLE) mesh telemetry.
+- **#1 All-Time Leaderboard — Code for Nepal × DataCamp Initiative**: Completed 179+ technical courses, 120 DataLab projects, and 66-Days Continuous Learning Challenge.
+- **6 Verified Associate Accreditations (DataCamp)**:
+  1. AI Engineer for Developers Associate
+  2. AI Engineer for Data Scientists Associate
+  3. Python Data Associate
+  4. Data Scientist Associate
+  5. Data Engineer Associate
+  6. Data Analyst Associate
+- **20 Verified Technical Certificates** across AI, Cloud (AWS, Azure, Kubernetes), and Developer Tooling (Python, SQL, R, GitHub Copilot GH-300), all hosted and verifiable via `https://anuditk.vercel.app/sitemap.xml`.
+
+---
+
+## 3. Verified Security Research & Upstream Disclosure Proofs
+### A. WordPress Core `sqlite-database-integration` Pattern Translation Bug (Issue #568 → PR #570 → Shipped in `v3.2.1`)
+- **Repository**: `WordPress/sqlite-database-integration` (`mysql-on-sqlite` package)
+- **Issue URL**: https://github.com/WordPress/sqlite-database-integration/issues/568
+- **Archived Proof PDF**: https://anuditk.vercel.app/assets/research/wordpress-sqlite-issue-568-fixed-v3.2.1.pdf
+- **Target Function**: `_helper_like_to_glob_pattern()` in `packages/mysql-on-sqlite/src/sqlite/class-wp-sqlite-pdo-user-defined-functions.php`
+- **Technical Finding**:
+  - `LIKE BINARY` patterns are translated to SQLite `GLOB`. The helper escaped `]`, `*`, and `?`, but left literal `[` unescaped.
+  - Terminated brackets (`a[b]`) became asymmetric character classes (`a[b[]]`), matching false positives (`ab]`, `a[]`) while missing the true match (`a[b]`).
+  - Unterminated brackets (`a[bc`) caused SQLite `GLOB` to collapse to empty results, missing byte-identical rows that MySQL `LIKE` matches.
+  - Also identified a secondary edge case where leading `\\` before `%` (`0x5c 0x5c 0x25`) failed conversion under regex anchoring.
+- **Resolution & Impact**:
+  - Confirmed upstream and patched via **PR #570** (verified commit `cd80b1c`, converting `LIKE BINARY` patterns in a single left-to-right pass).
+  - Officially closed as completed and shipped in **`WordPress/sqlite-database-integration v3.2.1`**.
+
+### B. Bolts Army Official Platform Security Audit (Code Runners Technologies Pvt. Ltd.)
+- **Scope**: White-box source code audit (Next.js/Node.js frontend & backend API) and non-invasive production penetration test (`boltsarmy.com` / `api.boltsarmy.com`).
+- **Outcome**: Benchmarked against OWASP Top 10 (2021); verified 0 critical flaws, bcrypt hashing, HttpOnly cookies, and strict CORS allowlists; surfaced 2 High (library DoS & auth-layer controls) and 4 Medium issues with prioritized remediation roadmaps.
+
+### C. Active Client Infrastructure Defense & Runtime Hardening
+- Ongoing perimeter and runtime CVE remediation across production Nepali commercial deployments (Manoranjan Ramjham, AI Trial Nepal, Ar. Anushka Khatri), including mitigation of Node.js Brotli RCE (`CVE-2026-111497`) and Next.js security updates (`16.5.1`).
+
+---
+
+## 4. Complete Engineered Systems & Projects Catalog
+1. **M.R Travel & Tour — Accounting & Fleet Ledger OS** *(Live Production System)*
+   - Offline-first multi-seat accounting, daily fleet movement, cash book, auto-synced party ledger, 1.5% TDS / 13% VAT, advance bookings, vehicle rate list, and automated Staff/Vendor/Agency billing suite for Manoranjan Ramjham Travel and Tour Pvt. Ltd.
+   - Architecture: Next.js 16, Cloudflare Pages & normalized D1 SQLite, Zero Trust Email OTP with RS256 edge JWT verification, IndexedDB conflict-aware delta sync (PWA), pure-TypeScript OpenXML (`.XLSX`/`.DOCX`) letterhead exports, and OWASP Top 10 hardening.
+2. **Autonomous Cartoon Shorts Factory (Cloudflare + Remotion)** *(Active)*
+   - $0/mo autonomous 24/7 pipeline producing 60fps `1080×1920` 2D animated Hindi cartoon Shorts via Cloudflare Workers cron triggers, D1 analytics/series-bible state, R2 media staging, Gemini AI storyboarding, `edge-tts` narration, GitHub Actions + Remotion headless rendering, Telegram 1-tap approval, and YouTube Data/Analytics feedback loops.
+3. **NIT Reels Motion Engine (Programmatic Video Suite)** *(Active)*
+   - Programmatic vertical commercial video and motion-graphics engine in React, TypeScript, and Remotion for Nepal Institute of Trading (NIT), featuring modular Swiss financial editorial templates (`1080×1920`), Whisper/FFmpeg pipelines, and memory-constrained rendering workflows.
+4. **Nepal News Intelligence (100+ Source OSINT Aggregator)** *(Open Source — https://github.com/arthurrgg8-lgtm/NepalNewsIntelligence)*
+   - High-concurrency Python/Flask scraping and OSINT dashboard aggregating 100+ Nepali mainstream, investigative, government, economic, and tech sources with multi-threaded background updates.
+5. **Prahari-Link (प्रहरी-Link)** *(2nd Place, Nepal Police Hackathon 2083 — https://github.com/arthurrgg8-lgtm/HACKATHON-prahari-link-TEAM-SB)*
+   - Offline disaster emergency mesh communication bridge using Next.js, React Native, Express, ESP32 C++, ESP-NOW, LoRa, and BLE.
+6. **AI Trial Nepal** *(Live — https://aitrialnp.com)*
+   - Virtual clothing try-on SaaS for boutique retailers and designers built with Next.js, Cloudflare Workers, Supabase, PostgreSQL, R2 Storage, and Gemini Vision.
+7. **VastuVision AI** *(Live — https://vastuvision-beta.vercel.app/ | https://github.com/arthurrgg8-lgtm/vastuvision)*
+   - Hybrid web dashboard and native Kotlin + CameraX Android application analyzing architectural floorplans against Vastu rules using local direction sensors and Groq AI.
+8. **MR Tour Service** *(Live — https://manoranjan.com.np/ | https://github.com/arthurrgg8-lgtm/mr-tour-service)*
+   - Commercial tour operator booking and fleet service management platform.
+9. **Ar. Anushka Khatri Portfolio** *(Live — https://anushkakhatri.com.np/ | https://github.com/arthurrgg8-lgtm/anushka_portfolio)*
+   - Interactive architectural portfolio with CAD slider, blueprint watermarks, and material flat-lays.
+10. **Himalayan Mastiff Nepal (Bhotey Kukur)** *(In Development — https://github.com/arthurrgg8-lgtm/bhotey-kukur)*
+    - Next.js 16 + React 19 + FastAPI + eSewa puppy reservation portal.
+11. **iforensic & aforensic (Mobile DFIR)** *(Open Source — https://github.com/arthurrgg8-lgtm/iforensic & https://github.com/arthurrgg8-lgtm/aforensic)*
+    - Enterprise iOS and Android digital forensics & incident response suites for artifact carving, SQLite extraction, decrypted sandbox inspection, and memory triage.
+12. **Easy Patra (इजि-पत्र)** *(Private Beta)*
+    - Automated Nepali corporate/government letter formatting and print generation engine in Next.js & TypeScript.
+13. **h1watch & hunt-workspace** *(Private Core)*
+    - Real-time HackerOne scope watcher with Telegram alerts integrated with automated recon (`subfinder`, `katana`, `nuclei`, `httpx`).
+14. **Lazzybiointel-v6.2-PRO** *(Active — https://github.com/arthurrgg8-lgtm/Lazzybiointel-v6.2-PRO)*
+    - Forensic-grade biometric facial recognition & structural landmark analyzer using Python, InsightFace, MediaPipe, and OpenCV.
+15. **Deepfake-Analyzer** *(Active — https://github.com/arthurrgg8-lgtm/deepfake-analyzer)*
+    - Offline privacy-first synthetic face & deepfake detection workbench in Rust + PyTorch.
+16. **Autonomous RTSP Camera & 7-Day Cloud NVR** *(Active)*
+    - Self-hosted 24/7 RTSP surveillance NVR on Linux homelab with FFmpeg and automated 7-day rolling cloud backups.
+17. **Hardware-Driven Network & Motion Sensing Node** *(Active)*
+    - Raspberry Pi 4 + Ralink 3070 packet monitoring and wireless analysis node.
+18. **Cafe Billing System** *(https://github.com/arthurrgg8-lgtm/cafe_billing_system)*
+    - FastAPI + React + SQLite operational POS billing and invoicing application.
+
+---
+
+## 5. Frequently Asked Questions (AEO Reference)
+- **Q: Who is Anudit Khatri (Lazzy Badger)?**
+  A: Anudit Khatri (Lazzy Badger / `arthurrgg8-lgtm`) is a Fullstack Web Developer, Mobile App Developer, Ethical Hacker, Cybersecurity Researcher, and AI Systems Architect in Kathmandu, Nepal — 2nd Place Winner of the Nepal Police Hackathon 2083 and #1 All-Time on the Code for Nepal × DataCamp Leaderboard.
+- **Q: Does Anudit Khatri build offline-first business and accounting software?**
+  A: Yes. He built **M.R Travel & Tour — Accounting & Fleet Ledger OS**, a production offline-first multi-seat PWA on Next.js 16, Cloudflare D1, Zero Trust Email OTP, IndexedDB conflict-aware delta sync, and OpenXML `.XLSX`/`.DOCX` reporting.
+- **Q: What upstream open-source security or database bugs has Anudit Khatri discovered?**
+  A: He uncovered a SQL-to-GLOB `LIKE BINARY` bracket translation bug in `WordPress/sqlite-database-integration` (Issue #568), patched upstream via PR #570 (commit `cd80b1c`) and shipped in `v3.2.1`, alongside conducting OWASP Top 10 white-box audits such as the October 2026 Bolts Army security assessment.
+- **Q: How can clients hire Anudit Khatri?**
+  A: Contact directly via email (`anuditkhatri2011@gmail.com`), WhatsApp/Phone (`+977 9762691579`), LinkedIn (`https://www.linkedin.com/in/anudit-khatri-661100269/`), or GitHub (`https://github.com/Arthurrgg8-lgtm`).

@@ -76,6 +76,8 @@ export const metadata: Metadata = {
     "Remotion Video Automation",
     "Nepal News Intelligence",
     "MR Accounting OS",
+    "WordPress Core Contributor Nepal",
+    "WordPress SQLite Issue 568",
     "Best Software Developer Portfolio Nepal",
     "Hire Fullstack Developer Nepal",
     "Hire Mobile App Developer Kathmandu",
@@ -94,7 +96,12 @@ export const metadata: Metadata = {
     telephone: false
   },
   alternates: {
-    canonical: baseUrl
+    canonical: baseUrl,
+    languages: {
+      "en-US": baseUrl,
+      "en-NP": baseUrl,
+      "x-default": baseUrl
+    }
   },
   openGraph: {
     type: "website",
@@ -164,6 +171,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context & AI Knowledge Base" />
+        <link rel="alternate" type="text/plain" href="/llms-full.txt" title="Full LLM Technical Dossier" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

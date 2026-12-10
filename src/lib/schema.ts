@@ -48,6 +48,18 @@ export const faqs = [
     question: "How can businesses in Kathmandu, Nepal, or internationally hire Anudit Khatri for development or security work?",
     answer: "Businesses, startups, agencies, and government or enterprise teams in Kathmandu, Lalitpur, Bhaktapur, Pokhara, across Nepal, or worldwide can hire Anudit Khatri (Lazzy Badger) for web development, mobile app development, custom software engineering, AI automation, and cybersecurity/ethical hacking engagements via email at anuditkhatri2011@gmail.com, direct WhatsApp/phone at +977 9762691579, LinkedIn (linkedin.com/in/anudit-khatri-661100269), or GitHub at github.com/Arthurrgg8-lgtm.",
     tags: ["Hire Web Developer Nepal", "Hire Mobile App Developer Kathmandu", "Hire Ethical Hacker Nepal", "IT Contract Consulting", "24h Direct Dispatch"]
+  },
+  {
+    category: "OFFLINE-FIRST SOFTWARE & FINTECH",
+    question: "Does Anudit Khatri build offline-first business, ERP, and accounting software in Nepal?",
+    answer: "Yes. Anudit Khatri engineered the M.R Travel & Tour — Accounting & Fleet Ledger OS, a production offline-first multi-seat PWA built with Next.js 16, Cloudflare Pages & normalized D1 SQLite, Cloudflare Zero Trust Email OTP with RS256 edge JWT verification, IndexedDB conflict-aware delta sync, and pure-TypeScript OpenXML (.XLSX and .DOCX) official letterhead reporting.",
+    tags: ["Offline-First PWA Nepal", "Cloudflare D1 Accounting", "Zero Trust ERP Kathmandu", "Custom Billing Software Nepal"]
+  },
+  {
+    category: "OPEN SOURCE & UPSTREAM RESEARCH",
+    question: "What upstream open-source bugs or security advisories has Anudit Khatri discovered?",
+    answer: "Anudit Khatri uncovered a subtle SQL-to-GLOB pattern translation flaw in WordPress Core's sqlite-database-integration (Issue #568), where unescaped '[' characters distorted LIKE BINARY queries into false positives and false negatives against MySQL semantics. The finding was confirmed upstream, patched via PR #570 (commit cd80b1c), and shipped in v3.2.1, alongside OWASP Top 10 white-box client audits such as the Bolts Army platform assessment.",
+    tags: ["WordPress Core SQLite #568", "PR #570 v3.2.1 Fix", "Upstream Vulnerability Research", "Bolts Army Security Audit"]
   }
 ];
 
@@ -67,6 +79,7 @@ export function generateSchemaGraph() {
       "Anudit Khatri Nepal",
       "Anudit Khatri Kathmandu"
     ],
+    identifier: ["arthurrgg8-lgtm", "anuditk", "lazzy-badger"],
     url: baseUrl,
     image: `${baseUrl}/assets/lazzy.jpeg`,
     jobTitle: [
@@ -156,7 +169,13 @@ export function generateSchemaGraph() {
       "LoRa, ESP32 & Wireless IoT Telemetry",
       "Cloud Infrastructure (AWS, Microsoft Azure, Cloudflare)",
       "Docker, Kubernetes & Linux Server Administration",
-      "IT Consulting & Enterprise Systems Architecture"
+      "IT Consulting & Enterprise Systems Architecture",
+      "Cloudflare Workers, D1 & R2",
+      "Cloudflare Zero Trust Architecture",
+      "Offline-First PWA & IndexedDB Sync",
+      "Programmatic Video & Remotion",
+      "WordPress Core SQLite Internals",
+      "OSINT & Web Data Aggregation"
     ],
     award: [
       "1st Place / #1 All-Time Leaderboard - Code for Nepal × DataCamp Community Initiative",
@@ -318,6 +337,26 @@ export function generateSchemaGraph() {
     }
   };
 
+  const researchReportSchema = {
+    "@type": "TechArticle",
+    "@id": `${baseUrl}/#wp-sqlite-568`,
+    headline: "_helper_like_to_glob_pattern(): patterns containing a literal '[' are mis-translated to GLOB vs. MySQL LIKE (WordPress Issue #568, Fixed in v3.2.1)",
+    description:
+      "Upstream query-translation bug discovery in WordPress/sqlite-database-integration (#568) showing asymmetric false positives and false negatives on LIKE BINARY patterns with literal '['. Patched via PR #570 (commit cd80b1c) and shipped in v3.2.1.",
+    url: "https://github.com/WordPress/sqlite-database-integration/issues/568",
+    datePublished: "2026-10-24",
+    dateModified: "2026-12-10",
+    author: {
+      "@id": `${baseUrl}/#person`
+    },
+    associatedMedia: {
+      "@type": "MediaObject",
+      encodingFormat: "application/pdf",
+      contentUrl: `${baseUrl}/assets/research/wordpress-sqlite-issue-568-fixed-v3.2.1.pdf`,
+      name: "WordPress sqlite-database-integration Issue #568 Fixed in v3.2.1 Proof PDF"
+    }
+  };
+
   const profilePageSchema = {
     "@type": "ProfilePage",
     "@id": baseUrl,
@@ -325,6 +364,20 @@ export function generateSchemaGraph() {
     name: `${profile.identity.name} (${profile.identity.brand_name}) - Technical Portfolio`,
     description: profile.about.persona,
     inLanguage: "en-US",
+    dateCreated: "2026-05-18",
+    dateModified: "2026-12-10",
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["h1", "#about", "#faq"]
+    },
+    significantLink: [
+      `https://github.com/${profile.socials.github}`,
+      profile.socials.linkedin,
+      `${baseUrl}/llms.txt`,
+      `${baseUrl}/llms-full.txt`,
+      `${baseUrl}/assets/AnuditCV.pdf`,
+      `${baseUrl}/assets/research/wordpress-sqlite-issue-568-fixed-v3.2.1.pdf`
+    ],
     mainEntity: {
       "@id": `${baseUrl}/#person`
     },
@@ -341,6 +394,7 @@ export function generateSchemaGraph() {
       faqSchema,
       professionalServiceSchema,
       webSiteSchema,
+      researchReportSchema,
       profilePageSchema
     ]
   };

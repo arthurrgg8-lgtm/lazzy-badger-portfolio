@@ -19,6 +19,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9
     },
     {
+      url: `${baseUrl}/llms-full.txt`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.9
+    },
+    {
+      url: `${baseUrl}/assets/research/wordpress-sqlite-issue-568-fixed-v3.2.1.pdf`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.85
+    },
+    {
       url: `${baseUrl}/assets/AnuditCV.pdf`,
       lastModified,
       changeFrequency: "monthly",
