@@ -22,6 +22,9 @@ const cspHeader = `
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   typedRoutes: true,
+  experimental: {
+    agentUpgrade: "security",
+  },
   turbopack: {
     root: __dirname,
   },
