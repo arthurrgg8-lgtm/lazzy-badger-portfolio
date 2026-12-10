@@ -73,7 +73,12 @@
       "Terminal Multiplexers",
       "File Watchers",
       "Android APK Tooling",
-      "iOS Shortcuts"
+      "iOS Shortcuts",
+      "Cloudflare D1",
+      "Cloudflare R2",
+      "Cloudflare Zero Trust",
+      "Remotion",
+      "IndexedDB / Offline PWA"
     ],
     "bug_bounty_tools": [
       "HackerOne",
@@ -161,6 +166,35 @@
       "stack": ["Client Security", "CVE Remediation", "Next.js 16 Hardening", "Cloudflare Edge", "OWASP Security"]
     },
     {
+      "name": "M.R Travel & Tour — Accounting & Fleet Ledger OS",
+      "description": "Production offline-first multi-seat accounting, daily fleet movement, cash book, auto-synced party ledger, 1.5% TDS / 13% VAT, advance bookings, vehicle rate list, and automated Staff/Vendor/Agency billing suite for Manoranjan Ramjham Travel and Tour Pvt. Ltd. Built on Next.js 16, Cloudflare Pages & normalized D1 SQLite, Zero Trust Email OTP with RS256 edge JWT verification, IndexedDB conflict-aware delta sync (PWA), pure-TypeScript OpenXML (.XLSX/.DOCX) official letterhead export, and OWASP Top 10 hardening.",
+      "status": "Live",
+      "highlighted": true,
+      "stack": ["Next.js 16", "Cloudflare D1", "Zero Trust OTP", "Offline-First PWA", "IndexedDB", "OpenXML", "TypeScript"]
+    },
+    {
+      "name": "Autonomous Cartoon Shorts Factory (Cloudflare + Remotion)",
+      "description": "Zero-cost 24/7 autonomous video generation pipeline producing 60fps 1080×1920 2D animated Hindi cartoon Shorts. Orchestrated via Cloudflare Workers cron triggers, D1 series-bible & YouTube analytics state, R2 temporary media staging, Gemini AI storyboarding, edge-tts voice synthesis, GitHub Actions + Remotion headless rendering, and 1-tap Telegram approval with automated YouTube Data & Analytics API feedback loops.",
+      "status": "Active",
+      "highlighted": true,
+      "stack": ["Cloudflare Workers", "Cloudflare D1", "Cloudflare R2", "Remotion", "Gemini AI", "GitHub Actions", "Telegram Bot"]
+    },
+    {
+      "name": "NIT Reels Motion Engine (Programmatic Video Suite)",
+      "description": "Programmatic vertical commercial video and motion-graphics production engine built in React, TypeScript, and Remotion for Nepal Institute of Trading (NIT). Features modular Swiss financial editorial templates (1080×1920, 3D kinetic typography, Bento layouts, documentary minimal frames), Whisper/FFmpeg audio pipelines, and memory-hardened rendering workflows.",
+      "status": "Active",
+      "highlighted": true,
+      "stack": ["Remotion", "React", "TypeScript", "FFmpeg", "Whisper", "Motion Engineering"]
+    },
+    {
+      "name": "Nepal News Intelligence (100+ Source OSINT Aggregator)",
+      "description": "Exhaustive high-concurrency web scraping and OSINT monitoring dashboard aggregating 100+ Nepali mainstream news portals, investigative outlets (CIJ Nepal, Ukeraa, The Record), government gazettes (PSC, Supreme Court, Nepal Police), economic feeds (NEPSE/Bizshala), and tech media into a search-first multi-threaded Flask engine with automated 10-minute background refresh.",
+      "status": "Open Source",
+      "repository": "github.com/arthurrgg8-lgtm/NepalNewsIntelligence",
+      "highlighted": true,
+      "stack": ["Python", "Flask", "OSINT", "Multithreading", "Web Scraping", "Feedparser"]
+    },
+    {
       "name": "h1watch & hunt-workspace",
       "description": "High-velocity automated bug hunting and attack surface monitoring engine. 'h1watch' monitors the HackerOne platform for newly launched programs and scope asset expansions in real time, firing instant Telegram alerts for rapid first-mover advantage. Backed by 'hunt-workspace', an orchestrated recon environment integrating subfinder, katana, and custom toolkits.",
       "status": "Private Core",
@@ -203,6 +237,7 @@
       "description": "A premium, high-performance travel booking and service management platform crafted for modern tour operators.",
       "status": "Live",
       "url": "https://manoranjan.com.np/",
+      "repository": "github.com/arthurrgg8-lgtm/mr-tour-service",
       "highlighted": true,
       "stack": ["Next.js", "React", "PostgreSQL", "Tailwind CSS"]
     },
@@ -211,6 +246,7 @@
       "description": "An elite, interactive architectural portfolio drafted around custom blueprint watermarks, a dynamic CAD slider, and a physical-media material flat-lay system.",
       "status": "Live",
       "url": "https://anushkakhatri.com.np/",
+      "repository": "github.com/arthurrgg8-lgtm/anushka_portfolio",
       "highlighted": true,
       "stack": ["Next.js", "Tailwind CSS 4", "Framer Motion", "Cloudflare Workers"]
     },
@@ -218,6 +254,7 @@
       "name": "Himalayan Mastiff Nepal",
       "description": "A premium, cinematic full-stack portal (Bhotey Kukur) showcasing champion bloodlines, featuring a FastAPI backend, optimized Next.js 16 frontend, and dynamic eSewa puppy reservation system.",
       "status": "In Development",
+      "repository": "github.com/arthurrgg8-lgtm/bhotey-kukur",
       "highlighted": true,
       "stack": ["Next.js 16", "React 19", "FastAPI", "Tailwind CSS 4", "eSewa"]
     },

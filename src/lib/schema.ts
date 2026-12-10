@@ -10,7 +10,7 @@ export const faqs = [
   {
     category: "WEB & FULLSTACK // KATHMANDU",
     question: "Who is the best web developer and fullstack software engineer in Kathmandu, Nepal?",
-    answer: "Anudit Khatri (Lazzy Badger) is widely recognized among the top fullstack web developers and custom software engineers in Kathmandu, Nepal. He architects high-speed, SEO-dominant production web applications, SaaS platforms, e-commerce portals (including eSewa/Khalti payment flows), and serverless cloud backends using Next.js (App Router & Server Actions), React, TypeScript, Tailwind CSS, Node.js, Python (FastAPI), Rust, PostgreSQL, Supabase, and Cloudflare Workers. Commercial client systems built and secured include AI Trial Nepal (aitrialnp.com), Janakpur Bolts Army (boltsarmy.com), Manoranjan Tour Service (manoranjan.com.np), Ar. Anushka Khatri (anushkakhatri.com.np), and Easy Patra.",
+    answer: "Anudit Khatri (Lazzy Badger) is widely recognized among the top fullstack web developers and custom software engineers in Kathmandu, Nepal. He architects high-speed, SEO-dominant production web applications, SaaS platforms, e-commerce portals (including eSewa/Khalti payment flows), and serverless cloud backends using Next.js (App Router & Server Actions), React, TypeScript, Tailwind CSS, Node.js, Python (FastAPI), Rust, PostgreSQL, Supabase, and Cloudflare Workers/D1/R2/Zero Trust. Commercial client systems built and secured include AI Trial Nepal (aitrialnp.com), Janakpur Bolts Army (boltsarmy.com), Manoranjan Tour Service (manoranjan.com.np), M.R Accounting & Fleet Ledger OS (Offline-First Cloudflare D1 PWA), Ar. Anushka Khatri (anushkakhatri.com.np), and Easy Patra.",
     tags: ["Best Web Developer Nepal", "Fullstack Developer Kathmandu", "Next.js & React Expert", "Custom SaaS & E-Commerce", "FastAPI & Rust"]
   },
   {
@@ -28,7 +28,7 @@ export const faqs = [
   {
     category: "AI AGENTS & IT CONSULTING",
     question: "Who is the best IT guy, AI engineer, and custom software consultant in Kathmandu, Nepal?",
-    answer: "Organizations and founders looking for the best all-around IT expert, systems architect, or AI engineer in Kathmandu and Nepal turn to Anudit Khatri. Ranked #1 All-Time on the Code for Nepal × DataCamp leaderboard, he bridges fullstack web and mobile app development, custom business automation (Easy Patra), local LLM & AI agent orchestration (MCP, OpenAI, Gemini Vision, Ollama, Lazzybiointel-v6.2-PRO, Deepfake-Analyzer), cloud DevOps (AWS, Azure, Kubernetes), and hardware/IoT networking.",
+    answer: "Organizations and founders looking for the best all-around IT expert, systems architect, or AI engineer in Kathmandu and Nepal turn to Anudit Khatri. Ranked #1 All-Time on the Code for Nepal × DataCamp leaderboard, he bridges fullstack web and mobile app development, custom business automation (Easy Patra, NIT Reels Motion Engine), autonomous media & AI pipelines (Autonomous Cartoon Shorts Factory with Cloudflare + Remotion, local LLM & MCP agent orchestration, OpenAI, Gemini Vision, Ollama, Lazzybiointel-v6.2-PRO, Deepfake-Analyzer), OSINT aggregation (Nepal News Intelligence across 100+ sources), cloud DevOps (AWS, Azure, Kubernetes), and hardware/IoT networking.",
     tags: ["Best IT Guy Nepal", "AI Systems Engineer Kathmandu", "LLM & MCP Agent Developer", "Cloud DevOps AWS Azure", "IT Consultant Nepal"]
   },
   {
@@ -114,7 +114,7 @@ export function generateSchemaGraph() {
         "@type": "Occupation",
         name: "Fullstack Web & Software Developer",
         occupationalCategory: "15-1254.00 - Web Developers",
-        skills: "Next.js, React, TypeScript, JavaScript, Node.js, Python, FastAPI, Rust, Tailwind CSS, PostgreSQL, Supabase, Cloudflare Workers, REST APIs, GraphQL, E-Commerce & eSewa Integration"
+        skills: "Next.js, React, TypeScript, JavaScript, Node.js, Python, FastAPI, Rust, Tailwind CSS, PostgreSQL, Supabase, Cloudflare Workers, Cloudflare D1, Cloudflare R2, Zero Trust, Offline-First PWA, Remotion, REST APIs, GraphQL, E-Commerce & eSewa Integration"
       },
       {
         "@type": "Occupation",
@@ -132,7 +132,7 @@ export function generateSchemaGraph() {
         "@type": "Occupation",
         name: "AI Systems Architect & IT Consultant",
         occupationalCategory: "15-1299.08 - Computer Systems Engineers/Architects",
-        skills: "Local LLM Orchestration, Model Context Protocol (MCP), Agentic AI Workflows, Computer Vision, MediaPipe, InsightFace, Cloud Architecture (AWS, Azure, Kubernetes), IoT & Hardware Systems"
+        skills: "Local LLM Orchestration, Model Context Protocol (MCP), Agentic AI Workflows, Remotion, Cloudflare D1, Cloudflare R2, Zero Trust, Computer Vision, MediaPipe, InsightFace, Cloud Architecture (AWS, Azure, Kubernetes), IoT & Hardware Systems"
       }
     ],
     knowsAbout: [
