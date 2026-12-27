@@ -108,7 +108,7 @@
       "Local AI Orchestration"
     ],
     "certifications": [
-      "🏆 First Nepali Security Researcher — NVIDIA Bug Bounty Payout ($2,000 · Intigriti)",
+      "🛡️ Validated Medium-Severity Security Finding (Intigriti · Coordinated Disclosure)",
       "🏆 #1 Rank - DataCamp / Code for Nepal All-Time Leaderboard",
       "🔥 Code for Nepal / DataCamp 66 Days Challenge Completer (#1 Rank)",
       "🏆 2nd Place - Nepal Police Hackathon 2083",
@@ -138,18 +138,16 @@
   },
   "projects": [
     {
-      "name": "NVIDIA Bug Bounty Program — Verified $2,000 Payout (Intigriti)",
-      "description": "Recognized and awarded a $2,000 USD Medium-severity bug bounty payout from NVIDIA via Intigriti (handle: lazzybadger88) — marking the first Nepali security researcher to receive a bug bounty payout from NVIDIA to date. Technical details are strictly withheld in compliance with responsible disclosure and program confidentiality guidelines.",
-      "status": "Bounty · $2,000",
-      "url": "/assets/research/nvidia-bug-bounty-payout-intigriti.png",
+      "name": "Validated Medium-Severity Security Finding (Intigriti)",
+      "description": "Submitted a validated Medium-severity security vulnerability under handle lazzybadger88 to a Fortune 500 technology vendor via Intigriti's official bug bounty program. Reward approved; technical details, vendor identity, and payout proof remain withheld pending coordinated disclosure clearance.",
+      "status": "Disclosure Pending",
       "highlighted": true,
       "stack": [
-        "NVIDIA Bug Bounty",
         "Intigriti",
+        "Bug Bounty",
         "Medium Severity",
-        "$2,000 Payout",
-        "First in Nepal",
-        "Responsible Disclosure"
+        "Coordinated Disclosure",
+        "Disclosure Pending"
       ]
     },
     {

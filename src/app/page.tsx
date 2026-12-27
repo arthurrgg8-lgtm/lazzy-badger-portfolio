@@ -28,7 +28,7 @@ function getSafeHref(url?: string): string | undefined {
 }
 
 const projectDiagnostics: Record<string, { host: string; port: number; class: string }> = {
-  "NVIDIA Bug Bounty Program — Verified $2,000 Payout (Intigriti)": { host: "app.intigriti.com", port: 443, class: "BOUNTY_WIN" },
+  "Validated Medium-Severity Security Finding (Intigriti)": { host: "app.intigriti.com", port: 443, class: "COORDINATED_DISC" },
   "Bolts Army Official Platform Security Audit (Code Runners Technologies)": { host: "api.boltsarmy.com", port: 443, class: "CLIENT_AUDIT" },
   "WordPress / SQLite Pattern Translation Research (Issue #568)": { host: "github.com", port: 443, class: "BUG_HUNT" },
   "Active Client Security & Infrastructure Hardening": { host: "client-edge", port: 443, class: "SEC_OPS" },
@@ -55,7 +55,6 @@ const projectDiagnostics: Record<string, { host: string; port: number; class: st
 };
 
 const galleryIntel: Record<string, string> = {
-  "NVIDIA // $2,000 INTIGRITI PAYOUT": "PROGRAM: NVIDIA // PLATFORM: INTIGRITI // HANDLE: lazzybadger88",
   "Night ride": "LAT: 27.7172° N // LNG: 85.3240° E",
   "ZONTES350 T": "LAT: 27.6815° N // LNG: 85.3182° E",
   "NATURE": "LAT: 27.8105° N // LNG: 85.2917° E",
@@ -81,31 +80,29 @@ const pillarSeoBriefs: Record<string, string> = {
 };
 
 const securityProofs: Record<
-  "nvidia" | "github" | "linkedin" | "wordpress",
+  "intigriti" | "github" | "linkedin" | "wordpress",
   {
-    src: string;
-    alt: string;
+    src?: string;
+    alt?: string;
     target: string;
     tag: string;
     assessor: string;
     client: string;
-    actionLabel: string;
-    actionUrl: string;
+    actionLabel?: string;
+    actionUrl?: string;
     pdfLabel?: string;
     pdfUrl?: string;
-    fit?: "cover" | "contain";
+    embargoed?: boolean;
+    embargoMessage?: string;
   }
 > = {
-  nvidia: {
-    src: "/assets/research/nvidia-bug-bounty-payout-intigriti.png",
-    alt: "Verified $2,000 NVIDIA Bug Bounty Payout on Intigriti for Anudit Khatri (lazzybadger88) — First Nepali Security Researcher to Receive an NVIDIA Payout",
-    target: "VERIFIED_PAYOUT // NVIDIA Bug Bounty Program (Intigriti)",
-    tag: "FIRST IN NEPAL // $2,000 · 5 · MEDIUM · NDA-SAFE",
-    assessor: "lazzybadger88 (Anudit Khatri)",
-    client: "NVIDIA (via Intigriti)",
-    actionLabel: "OPEN FULL PROOF ↗",
-    actionUrl: "/assets/research/nvidia-bug-bounty-payout-intigriti.png",
-    fit: "contain"
+  intigriti: {
+    target: "EMBARGOED // Coordinated Disclosure Pending",
+    tag: "INTIGRITI // MEDIUM // DISCLOSURE PENDING",
+    assessor: "HANDLE: lazzybadger88",
+    client: "Fortune 500 Technology Vendor (Embargoed)",
+    embargoed: true,
+    embargoMessage: "EMBARGOED // Coordinated Disclosure Pending — Proof withheld until written public disclosure clearance."
   },
   github: {
     src: "/assets/research/boltsarmy-security-audit-github.png",
@@ -150,7 +147,7 @@ export default function Home() {
   const [certViewMode, setCertViewMode] = useState<"grid" | "seals">("grid");
   const [activeCertHover, setActiveCertHover] = useState<string | null>(null);
   const [datacampProofTab, setDatacampProofTab] = useState<"activity" | "leaderboard">("activity");
-  const [securityProofTab, setSecurityProofTab] = useState<"nvidia" | "github" | "linkedin" | "wordpress">("nvidia");
+  const [securityProofTab, setSecurityProofTab] = useState<"intigriti" | "github" | "linkedin" | "wordpress">("intigriti");
   const [activePillar, setActivePillar] = useState<string | null>(null);
   const [activeSkill, setActiveSkill] = useState<string | null>(null);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
@@ -328,11 +325,11 @@ export default function Home() {
       <section className="section-shell relative z-10 grid items-start lg:items-center gap-8 lg:gap-12 pb-12 pt-20 sm:pt-28 md:pt-32 lg:grid-cols-[1.15fr_0.85fr] min-h-[calc(100vh-4rem)] scroll-mt-24" id="top">
         <Reveal delay={0.04} className="flex flex-col justify-center min-w-0 w-full">
           <a
-            href="#nvidia-bounty"
+            href="#intigriti-finding"
             className="mb-3 inline-flex w-fit max-w-full items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-500/10 px-3 py-1 font-mono text-[8.5px] sm:text-[9.5px] uppercase tracking-[0.14em] sm:tracking-[0.18em] text-emerald-300 shadow-[0_0_20px_rgba(16,185,129,0.18)] transition-all duration-300 hover:border-[var(--gold)] hover:bg-[var(--gold)]/15 hover:text-[var(--gold)]"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse shrink-0" />
-            <span className="truncate">NVIDIA BUG BOUNTY // $2,000 PAYOUT · 1ST NEPALI RESEARCHER TO DATE ↗</span>
+            <span className="truncate">INTIGRITI BUG BOUNTY // VALIDATED MEDIUM-SEVERITY FINDING · DISCLOSURE PENDING ↗</span>
           </a>
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1 mb-2.5 sm:mb-3 max-w-full">
             <span className="h-1.5 w-1.5 rounded-full bg-[var(--gold)] animate-pulse shrink-0" />
@@ -341,7 +338,7 @@ export default function Home() {
             </span>
           </div>
           <h1 className="font-display text-4xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-bold leading-[0.98] sm:leading-[0.9] md:leading-[0.86] tracking-[-0.04em] text-gradient">
-            <span className="sr-only">Anudit Khatri (Lazzy Badger) — First Nepali Security Researcher to Receive a Verified $2,000 NVIDIA Bug Bounty Payout (Intigriti — lazzybadger88), Premier Fullstack Web Developer, Mobile App Developer (Android &amp; iOS), Ethical Hacker, Cybersecurity Researcher, AI Systems Architect &amp; IT Specialist in Kathmandu, Nepal</span>
+            <span className="sr-only">Anudit Khatri (Lazzy Badger) — Premier Fullstack Web Developer, Mobile App Developer (Android &amp; iOS), Ethical Hacker, Cybersecurity Researcher, AI Systems Architect &amp; IT Specialist in Kathmandu, Nepal</span>
             <ScrambleText text={profile.identity.brand_name} trigger={startScramble} />
           </h1>
           <p className="mt-3.5 sm:mt-6 max-w-2xl text-sm sm:text-base md:text-lg leading-relaxed text-white/70">
@@ -480,8 +477,8 @@ export default function Home() {
               </div>
               <div className="flex flex-wrap items-center gap-2 font-mono text-[8.5px] sm:text-[9px]">
                 <span className="rounded-full border border-emerald-400/50 bg-emerald-500/15 px-3 py-1 text-emerald-300 uppercase tracking-wider sm:tracking-widest font-semibold flex items-center gap-1.5 shadow-[0_0_16px_rgba(16,185,129,0.2)]">
-                  <span>🏆</span>
-                  <span>NVIDIA Payout ($2,000 · 1st in Nepal)</span>
+                  <span>🛡️</span>
+                  <span>Intigriti Finding (Medium · Disclosure Pending)</span>
                 </span>
                 <span className="rounded-full border border-amber-400/40 bg-amber-400/10 px-3 py-1 text-amber-300 uppercase tracking-wider sm:tracking-widest font-semibold flex items-center gap-1.5">
                   <span className="h-1.5 w-1.5 rounded-full bg-amber-400 animate-pulse" />
@@ -498,32 +495,31 @@ export default function Home() {
 
             <div className="grid gap-6 sm:gap-8 lg:grid-cols-[1.1fr_0.9fr] items-start">
               <div className="space-y-4 sm:space-y-5">
-                {/* 00 // Historic Milestone: NVIDIA Bug Bounty Payout */}
+                {/* 00 // Milestone: Coordinated Disclosure (Intigriti) */}
                 <div
-                  id="nvidia-bounty"
+                  id="intigriti-finding"
                   className="scroll-mt-24 rounded-xl sm:rounded-2xl border border-emerald-400/45 bg-gradient-to-br from-emerald-500/[0.09] via-[rgba(215,181,109,0.06)] to-black/50 p-4 sm:p-6 relative shadow-[0_0_32px_rgba(16,185,129,0.12)]"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-1.5 font-mono text-[8.5px] sm:text-[9px] text-white/50 mb-2.5 border-b border-emerald-400/20 pb-2">
                     <div className="flex items-center gap-2">
                       <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                      <span className="text-emerald-300 uppercase tracking-wider font-semibold">00 // HISTORIC MILESTONE — NVIDIA BUG BOUNTY</span>
+                      <span className="text-emerald-300 uppercase tracking-wider font-semibold">00 // MILESTONE — COORDINATED DISCLOSURE</span>
                     </div>
-                    <span className="rounded bg-emerald-500/15 px-2 py-0.5 text-[8px] text-emerald-300 border border-emerald-400/40 font-semibold uppercase">$2,000 USD · 5 · MEDIUM</span>
+                    <span className="rounded bg-emerald-500/15 px-2 py-0.5 text-[8px] text-emerald-300 border border-emerald-400/40 font-semibold uppercase">MEDIUM</span>
                   </div>
                   <h4 className="text-base sm:text-lg lg:text-xl font-bold text-[var(--cream)] mb-1.5 font-display">
-                    First Nepali Security Researcher to Receive an NVIDIA Bug Bounty Payout
+                    Validated Medium-Severity Security Finding (Intigriti)
                   </h4>
                   <p className="text-xs sm:text-sm leading-relaxed text-white/75 mb-3.5">
-                    Awarded a verified <span className="text-emerald-300 font-semibold">$2,000 USD Medium-severity</span> bug bounty payout from <span className="text-white font-semibold">NVIDIA</span> through <span className="text-white font-semibold">Intigriti</span> under handle <span className="text-[var(--gold)] font-mono text-[11px]">lazzybadger88</span> — the first Nepali security researcher to receive a payout from NVIDIA to date. In strict accordance with responsible disclosure and program confidentiality policies, all technical details remain undisclosed.
+                    Submitted a validated Medium-severity security vulnerability under handle <span className="text-[var(--gold)] font-mono text-[11px]">lazzybadger88</span> to a Fortune 500 technology vendor via Intigriti&apos;s official bug bounty program. Reward approved; technical details, vendor identity, and payout proof remain withheld pending coordinated disclosure clearance.
                   </p>
-                  <div className="flex flex-wrap gap-1.5 mb-3.5 font-mono text-[7.5px] sm:text-[8px]">
+                  <div className="flex flex-wrap gap-1.5 font-mono text-[7.5px] sm:text-[8px]">
                     {[
-                      "PROGRAM: NVIDIA",
+                      "PROGRAM: PRIVATE / EMBARGOED",
                       "PLATFORM: INTIGRITI",
-                      "HANDLE: lazzybadger88",
-                      "PAYOUT: $2,000",
-                      "SEVERITY: 5 · MEDIUM",
-                      "STATUS: NDA-SAFE"
+                      "HANDLE: LAZZYBADGER88",
+                      "SEVERITY: MEDIUM",
+                      "STATUS: DISCLOSURE PENDING"
                     ].map((chip) => (
                       <span
                         key={chip}
@@ -532,34 +528,6 @@ export default function Home() {
                         {chip}
                       </span>
                     ))}
-                  </div>
-                  <div className="flex flex-wrap items-center gap-2 pt-1 font-mono text-[8px] sm:text-[9px]">
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setSecurityProofTab("nvidia");
-                      }}
-                      className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded border transition-colors cursor-pointer ${
-                        securityProofTab === "nvidia"
-                          ? "border-emerald-400 bg-emerald-500/20 text-emerald-200 font-bold shadow-[0_0_12px_rgba(16,185,129,0.2)]"
-                          : "border-white/10 bg-white/5 text-white/70 hover:border-emerald-400/40 hover:text-emerald-300"
-                      }`}
-                    >
-                      <span>🏆 View Payout Proof</span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setActiveGalleryModal({
-                          src: "/assets/research/nvidia-bug-bounty-payout-intigriti.png",
-                          alt: securityProofs.nvidia.alt,
-                          label: "NVIDIA // $2,000 INTIGRITI PAYOUT"
-                        });
-                      }}
-                      className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded border border-[var(--gold)]/35 bg-[var(--gold)]/10 text-[var(--gold)] hover:bg-[var(--gold)]/20 transition-colors cursor-pointer"
-                    >
-                      <span>⤢ Zoom Full Proof</span>
-                    </button>
                   </div>
                 </div>
 
@@ -685,16 +653,16 @@ export default function Home() {
                   <button
                     type="button"
                     onClick={() => {
-                      setSecurityProofTab("nvidia");
+                      setSecurityProofTab("intigriti");
                     }}
                     className={`flex items-center gap-1.5 px-2.5 py-1 rounded-md font-mono text-[8px] sm:text-[8.5px] uppercase tracking-wider transition-all duration-300 cursor-pointer ${
-                      securityProofTab === "nvidia"
+                      securityProofTab === "intigriti"
                         ? "bg-emerald-400 text-black font-bold shadow-[0_0_15px_rgba(16,185,129,0.35)]"
                         : "text-emerald-300/80 hover:text-emerald-200 hover:bg-emerald-500/10"
                     }`}
                   >
                     <span className="h-1.5 w-1.5 rounded-full bg-current" />
-                    <span>00 // NVIDIA ($2,000)</span>
+                    <span>00 // INTIGRITI FINDING</span>
                   </button>
                   <button
                     type="button"
@@ -749,36 +717,51 @@ export default function Home() {
                   <span className="text-white/30 hidden sm:inline truncate">{securityProofs[securityProofTab].tag}</span>
                 </div>
 
-                {/* Screenshot Display Frame */}
-                <button
-                  type="button"
-                  onClick={() => {
-                    setActiveGalleryModal({
-                      src: securityProofs[securityProofTab].src,
-                      alt: securityProofs[securityProofTab].alt,
-                      label:
-                        securityProofTab === "nvidia"
-                          ? "NVIDIA // $2,000 INTIGRITI PAYOUT"
-                          : securityProofs[securityProofTab].target
-                    });
-                  }}
-                  aria-label={`Inspect ${securityProofs[securityProofTab].alt} fullscreen`}
-                  className="relative block aspect-[16/10] w-full overflow-hidden rounded-lg sm:rounded-xl border border-white/5 bg-black/40 cursor-pointer text-left"
-                >
-                  <Image
-                    key={securityProofs[securityProofTab].src}
-                    src={securityProofs[securityProofTab].src}
-                    alt={securityProofs[securityProofTab].alt}
-                    fill
-                    className={`transition duration-700 group-hover:scale-[1.02] ${
-                      securityProofs[securityProofTab].fit === "contain"
-                        ? "object-contain p-2 bg-gradient-to-b from-[#0a0f12] via-[#06090c] to-black"
-                        : "object-cover object-top"
-                    }`}
-                    sizes="(max-width: 1024px) 100vw, 550px"
-                    priority={securityProofTab === "nvidia"}
-                  />
-                </button>
+                {/* Screenshot Display Frame / Embargoed Status Card */}
+                {securityProofs[securityProofTab].embargoed ? (
+                  <div className="relative flex aspect-[16/10] w-full flex-col items-center justify-center rounded-lg sm:rounded-xl border border-emerald-400/30 bg-gradient-to-br from-emerald-500/[0.06] via-black/80 to-[rgba(215,181,109,0.05)] p-6 text-center">
+                    <div className="pointer-events-none absolute left-3 top-3 h-3 w-3 border-l border-t border-emerald-400/50" />
+                    <div className="pointer-events-none absolute right-3 top-3 h-3 w-3 border-r border-t border-emerald-400/50" />
+                    <div className="pointer-events-none absolute left-3 bottom-3 h-3 w-3 border-l border-b border-[var(--gold)]/40" />
+                    <div className="pointer-events-none absolute right-3 bottom-3 h-3 w-3 border-r border-b border-[var(--gold)]/40" />
+                    <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-full border border-emerald-400/40 bg-emerald-500/10 text-emerald-300 shadow-[0_0_20px_rgba(16,185,129,0.18)]">
+                      <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="1.75" aria-hidden="true">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z" />
+                      </svg>
+                    </div>
+                    <p className="font-mono text-[10px] sm:text-xs font-semibold uppercase tracking-[0.16em] text-emerald-300 mb-2">
+                      STATUS: DISCLOSURE PENDING
+                    </p>
+                    <p className="max-w-sm font-mono text-[9.5px] sm:text-[11px] leading-relaxed text-white/75">
+                      {securityProofs[securityProofTab].embargoMessage}
+                    </p>
+                  </div>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const proof = securityProofs[securityProofTab];
+                      if (!proof.src || !proof.alt) return;
+                      setActiveGalleryModal({
+                        src: proof.src,
+                        alt: proof.alt,
+                        label: proof.target
+                      });
+                    }}
+                    aria-label={`Inspect ${securityProofs[securityProofTab].alt || securityProofs[securityProofTab].target} fullscreen`}
+                    className="relative block aspect-[16/10] w-full overflow-hidden rounded-lg sm:rounded-xl border border-white/5 bg-black/40 cursor-pointer text-left"
+                  >
+                    <Image
+                      key={securityProofs[securityProofTab].src}
+                      src={securityProofs[securityProofTab].src!}
+                      alt={securityProofs[securityProofTab].alt || ""}
+                      fill
+                      className="object-cover object-top transition duration-700 group-hover:scale-[1.02]"
+                      sizes="(max-width: 1024px) 100vw, 550px"
+                      priority={securityProofTab === "github"}
+                    />
+                  </button>
+                )}
 
                 {/* Footer Telemetry & External Link */}
                 <div className="mt-3 flex flex-wrap items-center justify-between gap-2 px-1 sm:px-2 font-mono text-[7.5px] sm:text-[8px] text-white/50">
@@ -794,14 +777,16 @@ export default function Home() {
                         {securityProofs[securityProofTab].pdfLabel}
                       </a>
                     )}
-                    <a
-                      href={securityProofs[securityProofTab].actionUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-[var(--gold)] hover:underline flex items-center gap-1"
-                    >
-                      {securityProofs[securityProofTab].actionLabel}
-                    </a>
+                    {securityProofs[securityProofTab].actionUrl && (
+                      <a
+                        href={securityProofs[securityProofTab].actionUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[var(--gold)] hover:underline flex items-center gap-1"
+                      >
+                        {securityProofs[securityProofTab].actionLabel}
+                      </a>
+                    )}
                   </div>
                 </div>
               </div>
@@ -1341,7 +1326,7 @@ export default function Home() {
                     </div>
                     {project.status && (
                       <span className={`rounded-full px-2.5 py-0.5 text-[8.5px] uppercase tracking-wider font-semibold font-mono flex items-center gap-1 border shrink-0 ${
-                        project.status.startsWith("Bounty")
+                        project.status === "Disclosure Pending"
                           ? "border-emerald-400/50 bg-emerald-500/15 text-emerald-300 shadow-[0_0_12px_rgba(16,185,129,0.2)]"
                           : project.status === "Live" || project.status.startsWith("Fixed")
                           ? "border-emerald-500/30 bg-emerald-500/10 text-emerald-400"
@@ -1352,7 +1337,7 @@ export default function Home() {
                           : "border-blue-400/30 bg-blue-400/10 text-blue-400"
                       }`}>
                         <span className={`h-1.5 w-1.5 rounded-full ${
-                          project.status.startsWith("Bounty") || project.status === "Live" || project.status.startsWith("Fixed")
+                          project.status === "Disclosure Pending" || project.status === "Live" || project.status.startsWith("Fixed")
                             ? "bg-emerald-400"
                             : project.status === "Audited"
                             ? "bg-amber-300"
@@ -1387,7 +1372,7 @@ export default function Home() {
                       </h3>
                       {project.status ? (
                         <span className={`hidden md:inline-flex rounded-full px-3 py-1 text-[9px] uppercase tracking-[0.2em] font-semibold font-mono items-center gap-1.5 border transition-all duration-300 ${
-                          project.status.startsWith("Bounty")
+                          project.status === "Disclosure Pending"
                             ? "border-emerald-400/50 bg-emerald-500/15 text-emerald-300 shadow-[0_0_14px_rgba(16,185,129,0.2)]"
                             : project.status === "Live" || project.status.startsWith("Fixed")
                             ? "border-emerald-500/30 bg-emerald-500/5 text-emerald-400"
@@ -1398,7 +1383,7 @@ export default function Home() {
                             : "border-blue-400/30 bg-blue-400/5 text-blue-400"
                         }`}>
                           <span className={`h-1.5 w-1.5 rounded-full ${
-                            project.status.startsWith("Bounty") || project.status === "Live" || project.status.startsWith("Fixed")
+                            project.status === "Disclosure Pending" || project.status === "Live" || project.status.startsWith("Fixed")
                               ? "bg-emerald-400"
                               : project.status === "Audited"
                               ? "bg-amber-300"
@@ -1730,7 +1715,7 @@ export default function Home() {
             <div className="space-y-2.5 sm:space-y-3 font-mono text-xs">
               <h4 className="text-[10px] uppercase tracking-[0.25em] sm:tracking-[0.3em] text-[var(--gold)] font-bold">Systems &amp; Honors</h4>
               <ul className="space-y-1.5 sm:space-y-2 text-white/65 text-[11px] sm:text-xs">
-                <li>• 🏆 First Nepali: NVIDIA Bug Bounty ($2,000 · Intigriti)</li>
+                <li>• 🛡️ Validated Medium-Severity Finding (Intigriti · Disclosure Pending)</li>
                 <li>• 🏆 2nd Place: Nepal Police Hackathon 2083</li>
                 <li>• 🏆 #1 All-Time: DataCamp × Code for Nepal</li>
                 <li>• 🎓 66-Days Continuous Challenge Completer</li>
