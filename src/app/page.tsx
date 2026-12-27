@@ -346,9 +346,9 @@ export default function Home() {
         <Reveal delay={0.04} className="flex flex-col justify-center min-w-0 w-full">
           <a
             href="#intigriti-finding"
-            className="mb-3 inline-flex w-fit max-w-full items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-500/10 px-3 py-1 font-mono text-[8.5px] sm:text-[9.5px] uppercase tracking-[0.14em] sm:tracking-[0.18em] text-emerald-300 shadow-[0_0_20px_rgba(16,185,129,0.18)] transition-all duration-300 hover:border-[var(--gold)] hover:bg-[var(--gold)]/15 hover:text-[var(--gold)]"
+            className="mb-3 inline-flex w-fit max-w-full items-center gap-2 rounded-xl sm:rounded-full border border-emerald-400/40 bg-emerald-500/10 px-3 py-1.5 sm:py-1 font-mono text-[8.5px] sm:text-[9.5px] uppercase tracking-[0.12em] sm:tracking-[0.16em] leading-snug text-emerald-300 shadow-[0_0_20px_rgba(16,185,129,0.18)] transition-all duration-300 hover:border-[var(--gold)] hover:bg-[var(--gold)]/15 hover:text-[var(--gold)]"
           >
-            <span className="truncate">INTIGRITI BUG BOUNTY // VALIDATED MEDIUM-SEVERITY FINDING · DISCLOSURE PENDING ↗</span>
+            <span>INTIGRITI // VALIDATED MEDIUM FINDING · DISCLOSURE PENDING ↗</span>
           </a>
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1 mb-2.5 sm:mb-3 max-w-full">
             <span className="font-mono text-[8px] xs:text-[8.5px] sm:text-[9.5px] uppercase tracking-[0.14em] sm:tracking-[0.22em] text-[var(--gold)] break-words leading-tight">
@@ -359,7 +359,7 @@ export default function Home() {
             <span className="sr-only">Anudit Khatri (Lazzy Badger) — Premier Fullstack Web Developer, Mobile App Developer (Android &amp; iOS), Ethical Hacker, Cybersecurity Researcher, AI Systems Architect &amp; IT Specialist in Kathmandu, Nepal</span>
             <ScrambleText text={profile.identity.brand_name} trigger={startScramble} />
           </h1>
-          <p className="mt-2.5 sm:mt-3 font-mono text-[11px] sm:text-xs uppercase tracking-[0.18em] text-[var(--gold)]">
+          <p className="mt-2.5 sm:mt-3 font-mono text-[10.5px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.18em] leading-relaxed text-[var(--gold)]">
             Anudit Khatri — Fullstack, AI &amp; Cybersecurity Engineer · Kathmandu, Nepal
           </p>
           <p className="mt-3.5 sm:mt-6 max-w-2xl text-sm sm:text-base md:text-lg leading-relaxed text-white/70">
@@ -722,16 +722,16 @@ export default function Home() {
                 </div>
 
                 {/* HUD Banner Header */}
-                <div className="mb-2 flex items-center justify-between gap-1.5 rounded bg-black/85 px-2.5 py-1 font-mono text-[7.5px] sm:text-[8px] text-[var(--gold)] backdrop-blur-md border border-white/10 truncate">
-                  <div className="flex items-center gap-1.5 shrink-0">
-                    <span className="truncate max-w-[280px] sm:max-w-none">{securityProofs[securityProofTab].target}</span>
+                <div className="mb-2 flex items-center justify-between gap-1.5 rounded bg-black/85 px-2.5 py-1 font-mono text-[7.5px] sm:text-[8px] text-[var(--gold)] backdrop-blur-md border border-white/10 min-w-0">
+                  <div className="flex items-center gap-1.5 min-w-0 flex-1">
+                    <span className="truncate">{securityProofs[securityProofTab].target}</span>
                   </div>
-                  <span className="text-white/30 hidden sm:inline truncate">{securityProofs[securityProofTab].tag}</span>
+                  <span className="text-white/30 hidden sm:inline truncate shrink-0">{securityProofs[securityProofTab].tag}</span>
                 </div>
 
                 {/* Screenshot Display Frame / Embargoed Status Card */}
                 {securityProofs[securityProofTab].embargoed ? (
-                  <div className="relative flex aspect-[16/10] w-full flex-col items-center justify-center rounded-lg sm:rounded-xl border border-emerald-400/30 bg-gradient-to-br from-emerald-500/[0.06] via-black/80 to-[rgba(215,181,109,0.05)] p-6 text-center">
+                  <div className="relative flex min-h-[220px] sm:min-h-0 sm:aspect-[16/10] w-full flex-col items-center justify-center rounded-lg sm:rounded-xl border border-emerald-400/30 bg-gradient-to-br from-emerald-500/[0.06] via-black/80 to-[rgba(215,181,109,0.05)] p-4 sm:p-6 text-center">
                     <div className="pointer-events-none absolute left-3 top-3 h-3 w-3 border-l border-t border-emerald-400/50" />
                     <div className="pointer-events-none absolute right-3 top-3 h-3 w-3 border-r border-t border-emerald-400/50" />
                     <div className="pointer-events-none absolute left-3 bottom-3 h-3 w-3 border-l border-b border-[var(--gold)]/40" />

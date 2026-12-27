@@ -20,7 +20,7 @@ const logos: LogoItem[] = [
     src: "/assets/logos/hackerone.png",
     width: 140,
     height: 31,
-    className: "h-6 sm:h-7 w-auto"
+    className: "h-5 sm:h-7 w-auto"
   },
   {
     id: "intigriti",
@@ -28,7 +28,7 @@ const logos: LogoItem[] = [
     src: "/assets/logos/intigriti.png",
     width: 38,
     height: 34,
-    className: "h-7 sm:h-8 w-auto",
+    className: "h-6 sm:h-8 w-auto",
     label: "INTIGRITI"
   },
   {
@@ -37,7 +37,7 @@ const logos: LogoItem[] = [
     src: "/assets/logos/nvidia.png",
     width: 48,
     height: 38,
-    className: "h-9 sm:h-10 w-auto"
+    className: "h-7 sm:h-10 w-auto"
   },
   {
     id: "wordpress",
@@ -45,7 +45,7 @@ const logos: LogoItem[] = [
     src: "/assets/logos/wordpress.png",
     width: 34,
     height: 34,
-    className: "h-7 sm:h-8 w-auto",
+    className: "h-6 sm:h-8 w-auto",
     label: "WordPress"
   },
   {
@@ -54,7 +54,7 @@ const logos: LogoItem[] = [
     src: "/assets/logos/code-runners.png",
     width: 82,
     height: 44,
-    className: "h-10 sm:h-11 w-auto"
+    className: "h-8 sm:h-11 w-auto"
   },
   {
     id: "nepal-police",
@@ -62,7 +62,7 @@ const logos: LogoItem[] = [
     src: "/assets/logos/nepal-police.png",
     width: 38,
     height: 38,
-    className: "h-9 sm:h-10 w-auto",
+    className: "h-8 sm:h-10 w-auto",
     label: "NEPAL POLICE",
     sublabel: "HACKATHON 2083"
   }
@@ -116,14 +116,14 @@ export function TrustedMarquee() {
         Trusted By &amp; Recognized Across
       </p>
 
-      <div className="relative w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
+      <div className="relative w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)] sm:[mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
         <div className="flex w-max items-center animate-logo-marquee will-change-transform">
-          <div className="flex shrink-0 items-center gap-12 sm:gap-16 lg:gap-20 pr-12 sm:pr-16 lg:pr-20">
+          <div className="flex shrink-0 items-center gap-8 sm:gap-14 lg:gap-20 pr-8 sm:pr-14 lg:pr-20">
             {logos.map((logo) => (
               <LogoEntry key={logo.id} logo={logo} />
             ))}
           </div>
-          <div className="flex shrink-0 items-center gap-12 sm:gap-16 lg:gap-20 pr-12 sm:pr-16 lg:pr-20" aria-hidden="true">
+          <div className="flex shrink-0 items-center gap-8 sm:gap-14 lg:gap-20 pr-8 sm:pr-14 lg:pr-20" aria-hidden="true">
             {logos.map((logo) => (
               <LogoEntry key={`dup-${logo.id}`} logo={logo} decorative />
             ))}
