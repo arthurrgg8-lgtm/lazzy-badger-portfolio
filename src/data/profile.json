@@ -81,6 +81,7 @@
       "IndexedDB / Offline PWA"
     ],
     "bug_bounty_tools": [
+      "Intigriti",
       "HackerOne",
       "Bugcrowd",
       "Burp Suite",
@@ -107,6 +108,7 @@
       "Local AI Orchestration"
     ],
     "certifications": [
+      "🏆 First Nepali Security Researcher — NVIDIA Bug Bounty Payout ($2,000 · Intigriti)",
       "🏆 #1 Rank - DataCamp / Code for Nepal All-Time Leaderboard",
       "🔥 Code for Nepal / DataCamp 66 Days Challenge Completer (#1 Rank)",
       "🏆 2nd Place - Nepal Police Hackathon 2083",
@@ -135,6 +137,21 @@
     ]
   },
   "projects": [
+    {
+      "name": "NVIDIA Bug Bounty Program — Verified $2,000 Payout (Intigriti)",
+      "description": "Recognized and awarded a $2,000 USD Medium-severity bug bounty payout from NVIDIA via Intigriti (handle: lazzybadger88) — marking the first Nepali security researcher to receive a bug bounty payout from NVIDIA to date. Technical details are strictly withheld in compliance with responsible disclosure and program confidentiality guidelines.",
+      "status": "Bounty · $2,000",
+      "url": "/assets/research/nvidia-bug-bounty-payout-intigriti.png",
+      "highlighted": true,
+      "stack": [
+        "NVIDIA Bug Bounty",
+        "Intigriti",
+        "Medium Severity",
+        "$2,000 Payout",
+        "First in Nepal",
+        "Responsible Disclosure"
+      ]
+    },
     {
       "name": "Bolts Army Official Platform Security Audit (Code Runners Technologies)",
       "description": "Comprehensive white-box static source code review (Next.js/Node.js frontend & backend API) and non-invasive live production penetration test for Code Runners Technologies Pvt. Ltd. (Janakpur Bolts Army official fan platform). Benchmarked against OWASP Top 10 (2021), validated bcrypt hashing, strict CORS allowlisting, and HttpOnly session controls, and surfaced 2 High (DoS/library gaps) and 4 Medium issues with prioritized remediation roadmaps.",

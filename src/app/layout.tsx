@@ -20,17 +20,28 @@ const baseUrl = "https://anuditk.vercel.app";
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
-    default: "Anudit Khatri (Lazzy Badger) | Best Web, Mobile App Developer, Ethical Hacker & Cybersecurity Expert in Kathmandu, Nepal",
+    default: "Anudit Khatri (Lazzy Badger) | First Nepali NVIDIA Bug Bounty Recipient, Ethical Hacker, Fullstack Web, Mobile & AI Engineer — Kathmandu, Nepal",
     template: "%s | Anudit Khatri (Lazzy Badger) — Kathmandu, Nepal"
   },
   description:
-    "Official portfolio of Anudit Khatri (Lazzy Badger) — Premier Fullstack Web Developer, Mobile App Developer (Android & iOS), Ethical Hacker, Cybersecurity Researcher, AI Systems Architect, and IT Consultant in Kathmandu, Nepal. 2nd Place Nepal Police Hackathon 2083 Winner & #1 All-Time DataCamp Leaderboard. Available for custom software, web, mobile app, AI, and security engineering.",
+    "Official portfolio of Anudit Khatri (Lazzy Badger / lazzybadger88) — First Nepali security researcher to receive a verified $2,000 USD bug bounty payout from NVIDIA via Intigriti to date (technical details withheld per responsible disclosure). Premier Fullstack Web Developer, Mobile App Developer (Android & iOS), Ethical Hacker, Cybersecurity Researcher, AI Systems Architect, and IT Consultant in Kathmandu, Nepal. 2nd Place Nepal Police Hackathon 2083 Winner & #1 All-Time DataCamp Leaderboard.",
   keywords: [
     "Anudit Khatri",
     "Lazzy Badger",
     "LazzyBadger",
     "anuditk",
     "Arthurrgg8-lgtm",
+    "First Nepali to receive payout from NVIDIA",
+    "First Nepali NVIDIA bug bounty researcher",
+    "NVIDIA Bug Bounty Nepal",
+    "NVIDIA Bug Bounty Payout Nepal",
+    "NVIDIA Intigriti Nepal",
+    "Anudit Khatri NVIDIA",
+    "lazzybadger88",
+    "lazzybadger88 Intigriti",
+    "Nepali ethical hacker NVIDIA",
+    "Intigriti bug bounty hunter Nepal",
+    "$2000 NVIDIA bug bounty Nepal",
     "Best Web Developer in Nepal",
     "Best Web Developer in Kathmandu",
     "Best Mobile App Developer in Nepal",
@@ -105,9 +116,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    title: "Anudit Khatri (Lazzy Badger) | Best Web, Mobile App Developer, Ethical Hacker & IT Expert in Kathmandu, Nepal",
+    title: "Anudit Khatri (Lazzy Badger) | First Nepali NVIDIA Bug Bounty Recipient, Ethical Hacker, Web & AI Engineer — Kathmandu, Nepal",
     description:
-      "Premier Fullstack Web & Mobile App Developer, Ethical Hacker, Cybersecurity Researcher, and AI Systems Architect in Kathmandu, Nepal. 2nd Place Nepal Police Hackathon Winner & #1 All-Time DataCamp Leaderboard.",
+      "First Nepali security researcher to receive a verified $2,000 NVIDIA Bug Bounty payout via Intigriti (lazzybadger88) to date. Premier Fullstack Web & Mobile App Developer, Ethical Hacker, Cybersecurity Researcher, and AI Systems Architect in Kathmandu, Nepal. 2nd Place Nepal Police Hackathon Winner & #1 All-Time DataCamp Leaderboard.",
     url: baseUrl,
     siteName: "Anudit Khatri (Lazzy Badger) - Technical Engineering Portfolio",
     locale: "en_US",
@@ -123,9 +134,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Anudit Khatri (Lazzy Badger) | Web, Mobile App, AI & Cybersecurity Engineer (Kathmandu, Nepal)",
+    title: "Anudit Khatri (Lazzy Badger) | First Nepali NVIDIA Bug Bounty Recipient & Security Engineer (Kathmandu, Nepal)",
     description:
-      "Premier Fullstack Web & Mobile App Developer, Ethical Hacker, Cybersecurity Researcher, and AI Systems Architect in Kathmandu, Nepal. 2nd Place Nepal Police Hackathon Winner & #1 All-Time DataCamp Leaderboard.",
+      "First Nepali security researcher to receive a verified $2,000 NVIDIA Bug Bounty payout via Intigriti (lazzybadger88) to date. Fullstack Web & Mobile App Developer, Ethical Hacker, Cybersecurity Researcher, and AI Systems Architect in Kathmandu, Nepal.",
     images: ["/opengraph-image"],
     creator: "@anudit1.5"
   },

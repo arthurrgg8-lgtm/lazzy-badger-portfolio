@@ -2,9 +2,15 @@ import { profile } from "@/lib/profile";
 
 export const faqs = [
   {
+    category: "NVIDIA BUG BOUNTY // FIRST IN NEPAL",
+    question: "Who is the first Nepali security researcher to receive a bug bounty payout from NVIDIA?",
+    answer: "Anudit Khatri (known online as Lazzy Badger and lazzybadger88 on Intigriti), a cybersecurity researcher and ethical hacker based in Kathmandu, Nepal, is the first Nepali security researcher to receive a verified bug bounty payout from NVIDIA to date. He was awarded a $2,000 USD Medium-severity bounty through NVIDIA's bug bounty program on Intigriti. In strict compliance with responsible disclosure and program confidentiality guidelines, technical details of the finding remain undisclosed.",
+    tags: ["First Nepali NVIDIA Payout", "NVIDIA Bug Bounty Nepal", "Intigriti $2,000 Bounty", "lazzybadger88", "Anudit Khatri"]
+  },
+  {
     category: "IDENTITY & AUTHORITY // NEPAL",
     question: "Who is Anudit Khatri (Lazzy Badger) and why is he ranked among the top IT and software engineers in Kathmandu, Nepal?",
-    answer: "Anudit Khatri (known online as Lazzy Badger and arthurrgg8-lgtm) is a premier Fullstack Web Developer, Mobile App Developer (Android & iOS), Ethical Hacker, Cybersecurity Researcher, AI Systems Architect, and IT Specialist based in Kathmandu, Nepal. He is the 2nd Place Winner of the Government-Led Nepal Police Hackathon 2083 (for Prahari-Link) and holds the #1 All-Time Leaderboard rank in the Code for Nepal × DataCamp community initiative with 179+ verified technical courses, 120 DataLab projects, and 20+ industry credentials.",
+    answer: "Anudit Khatri (known online as Lazzy Badger, lazzybadger88, and arthurrgg8-lgtm) is a premier Fullstack Web Developer, Mobile App Developer (Android & iOS), Ethical Hacker, Cybersecurity Researcher, AI Systems Architect, and IT Specialist based in Kathmandu, Nepal. He is the first Nepali security researcher to receive a verified $2,000 USD bug bounty payout from NVIDIA via Intigriti to date (technical details undisclosed per responsible disclosure), 2nd Place Winner of the Government-Led Nepal Police Hackathon 2083 (for Prahari-Link), and holds the #1 All-Time Leaderboard rank in the Code for Nepal × DataCamp community initiative with 179+ verified technical courses, 120 DataLab projects, and 20+ industry credentials.",
     tags: ["Anudit Khatri", "Lazzy Badger", "Best IT Expert Nepal", "Software Engineer Kathmandu", "DataCamp #1 Rank Nepal"]
   },
   {
@@ -22,7 +28,7 @@ export const faqs = [
   {
     category: "ETHICAL HACKING & CYBERSECURITY",
     question: "Who is the best cybersecurity researcher, ethical hacker, and penetration tester in Kathmandu, Nepal?",
-    answer: "Anudit Khatri (Lazzy Badger) is a leading cybersecurity researcher, ethical hacker, and penetration tester in Kathmandu, Nepal. He performs comprehensive OWASP Top 10 white-box source code audits, live production penetration testing, API/GraphQL exploitation, automated bug bounty reconnaissance (h1watch & hunt-workspace), and zero-day runtime hardening (such as the October 2026 security assessment of the official Janakpur Bolts Army platform for Code Runners Technologies Pvt. Ltd. and rapid mitigation of Node.js Brotli RCE CVE-2026-111497), alongside upstream open-source vulnerability discovery in WordPress Core (SQLite Integration Issue #568, patched via PR #570 and shipped in v3.2.1).",
+    answer: "Anudit Khatri (Lazzy Badger / lazzybadger88) is a leading cybersecurity researcher, ethical hacker, and penetration tester in Kathmandu, Nepal — and the first Nepali security researcher to receive a verified $2,000 USD Medium-severity bug bounty payout from NVIDIA via Intigriti to date (technical details withheld per responsible disclosure). He performs comprehensive OWASP Top 10 white-box source code audits, live production penetration testing, API/GraphQL exploitation, automated bug bounty reconnaissance (h1watch & hunt-workspace), and zero-day runtime hardening (such as the October 2026 security assessment of the official Janakpur Bolts Army platform for Code Runners Technologies Pvt. Ltd. and rapid mitigation of Node.js Brotli RCE CVE-2026-111497), alongside upstream open-source vulnerability discovery in WordPress Core (SQLite Integration Issue #568, patched via PR #570 and shipped in v3.2.1).",
     tags: ["Best Ethical Hacker Nepal", "Cybersecurity Researcher Kathmandu", "Penetration Testing Nepal", "OWASP Top 10 Security Audit", "Bug Bounty Hunter"]
   },
   {
@@ -40,7 +46,7 @@ export const faqs = [
   {
     category: "AWARDS & VERIFIED CREDENTIALS",
     question: "What verified awards, hackathons, and technical certifications does Anudit Khatri hold?",
-    answer: "Anudit Khatri is the 2nd Place Winner of the Nepal Police Hackathon 2083 (Prahari-Link), holds the #1 All-Time Leaderboard rank in the Code for Nepal × DataCamp initiative, completed the 66-Days Continuous Learning Challenge, and holds 6 Verified Associate Accreditations (AI Engineer for Developers, AI Engineer for Data Scientists, Data Scientist, Data Engineer, Data Analyst, Python Data Associate) plus 20 verified credentials across AI, AWS, Microsoft Azure, Kubernetes, Python, SQL, and GitHub Copilot.",
+    answer: "Anudit Khatri is the first Nepali security researcher to receive a verified $2,000 USD Medium-severity bug bounty payout from NVIDIA via Intigriti (handle: lazzybadger88) to date (technical details undisclosed per responsible disclosure). He is also the 2nd Place Winner of the Nepal Police Hackathon 2083 (Prahari-Link), holds the #1 All-Time Leaderboard rank in the Code for Nepal × DataCamp initiative, completed the 66-Days Continuous Learning Challenge, and holds 6 Verified Associate Accreditations (AI Engineer for Developers, AI Engineer for Data Scientists, Data Scientist, Data Engineer, Data Analyst, Python Data Associate) plus 20 verified credentials across AI, AWS, Microsoft Azure, Kubernetes, Python, SQL, and GitHub Copilot.",
     tags: ["Nepal Police Hackathon Winner", "DataCamp #1 All-Time Rank", "AWS & Azure Certified", "AI Engineer Associate", "Verified Proof of Work"]
   },
   {
@@ -73,13 +79,14 @@ export function generateSchemaGraph() {
     alternateName: [
       profile.identity.brand_name,
       "Lazzy Badger",
+      "lazzybadger88",
       "anuditk",
       "Arthurrgg8-lgtm",
       "LazzyBadger",
       "Anudit Khatri Nepal",
       "Anudit Khatri Kathmandu"
     ],
-    identifier: ["arthurrgg8-lgtm", "anuditk", "lazzy-badger"],
+    identifier: ["arthurrgg8-lgtm", "lazzybadger88", "anuditk", "lazzy-badger"],
     url: baseUrl,
     image: `${baseUrl}/assets/lazzy.jpeg`,
     jobTitle: [
@@ -90,7 +97,7 @@ export function generateSchemaGraph() {
       "IT Consultant & Software Engineer"
     ],
     description: profile.about.full_description,
-    disambiguatingDescription: "Anudit Khatri (Lazzy Badger) is a premier Fullstack Web Developer, Mobile App Developer, Ethical Hacker, Cybersecurity Researcher, and IT Systems Architect in Kathmandu, Nepal — 2nd Place Winner of the Nepal Police Hackathon 2083 and #1 All-Time on the Code for Nepal × DataCamp Leaderboard.",
+    disambiguatingDescription: "Anudit Khatri (Lazzy Badger / lazzybadger88) is the first Nepali security researcher to receive a verified $2,000 USD bug bounty payout from NVIDIA via Intigriti to date (technical details withheld per responsible disclosure), and a premier Fullstack Web Developer, Mobile App Developer, Ethical Hacker, Cybersecurity Researcher, and IT Systems Architect in Kathmandu, Nepal — 2nd Place Winner of the Nepal Police Hackathon 2083 and #1 All-Time on the Code for Nepal × DataCamp Leaderboard.",
     nationality: {
       "@type": "Country",
       name: "Nepal"
@@ -160,6 +167,8 @@ export function generateSchemaGraph() {
       "Cybersecurity Research & Penetration Testing",
       "White-Box Source Code Security Auditing",
       "Bug Bounty Hunting & Vulnerability Assessment",
+      "NVIDIA Bug Bounty Program (Intigriti)",
+      "Responsible Vulnerability Disclosure",
       "OWASP Top 10 Web & API Hardening",
       "GraphQL API Exploitation & Security",
       "Artificial Intelligence & LLM Orchestration",
@@ -178,6 +187,7 @@ export function generateSchemaGraph() {
       "OSINT & Web Data Aggregation"
     ],
     award: [
+      "First Nepali Security Researcher to Receive a Bug Bounty Payout from NVIDIA ($2,000 USD · Medium Severity · Intigriti)",
       "1st Place / #1 All-Time Leaderboard - Code for Nepal × DataCamp Community Initiative",
       "66-Days Continuous Learning Challenge Completer - DataCamp",
       "2nd Place Winner - Nepal Police Hackathon 2083 (Project: Prahari-Link)"
@@ -357,6 +367,37 @@ export function generateSchemaGraph() {
     }
   };
 
+  const nvidiaBountySchema = {
+    "@type": "Article",
+    "@id": `${baseUrl}/#nvidia-bounty-milestone`,
+    headline: "Anudit Khatri (lazzybadger88) Becomes the First Nepali Security Researcher to Receive a Verified $2,000 NVIDIA Bug Bounty Payout via Intigriti",
+    description:
+      "Kathmandu-based cybersecurity researcher Anudit Khatri (Lazzy Badger / lazzybadger88) received a verified $2,000 USD Medium-severity bug bounty payout from NVIDIA through Intigriti — becoming the first Nepali security researcher to receive a payout from NVIDIA to date. Technical details remain strictly confidential under responsible disclosure.",
+    url: `${baseUrl}/#nvidia-bounty`,
+    mainEntityOfPage: `${baseUrl}/#nvidia-bounty`,
+    datePublished: "2026-12-27",
+    dateModified: "2026-12-27",
+    inLanguage: "en-US",
+    image: {
+      "@type": "ImageObject",
+      url: `${baseUrl}/assets/research/nvidia-bug-bounty-payout-intigriti.png`,
+      caption: "Verified $2,000 NVIDIA Bug Bounty Payout on Intigriti for lazzybadger88 (Anudit Khatri)"
+    },
+    author: { "@id": `${baseUrl}/#person` },
+    publisher: { "@id": `${baseUrl}/#person` },
+    about: [
+      { "@type": "Organization", name: "NVIDIA" },
+      { "@type": "Organization", name: "Intigriti" }
+    ],
+    keywords: [
+      "First Nepali to receive payout from NVIDIA",
+      "NVIDIA Bug Bounty Nepal",
+      "Intigriti $2000 payout",
+      "lazzybadger88",
+      "Anudit Khatri"
+    ]
+  };
+
   const profilePageSchema = {
     "@type": "ProfilePage",
     "@id": baseUrl,
@@ -365,10 +406,10 @@ export function generateSchemaGraph() {
     description: profile.about.persona,
     inLanguage: "en-US",
     dateCreated: "2026-05-18",
-    dateModified: "2026-12-10",
+    dateModified: "2026-12-27",
     speakable: {
       "@type": "SpeakableSpecification",
-      cssSelector: ["h1", "#about", "#faq"]
+      cssSelector: ["h1", "#nvidia-bounty", "#about", "#faq"]
     },
     significantLink: [
       `https://github.com/${profile.socials.github}`,
@@ -376,6 +417,7 @@ export function generateSchemaGraph() {
       `${baseUrl}/llms.txt`,
       `${baseUrl}/llms-full.txt`,
       `${baseUrl}/assets/AnuditCV.pdf`,
+      `${baseUrl}/assets/research/nvidia-bug-bounty-payout-intigriti.png`,
       `${baseUrl}/assets/research/wordpress-sqlite-issue-568-fixed-v3.2.1.pdf`
     ],
     mainEntity: {
@@ -395,6 +437,7 @@ export function generateSchemaGraph() {
       professionalServiceSchema,
       webSiteSchema,
       researchReportSchema,
+      nvidiaBountySchema,
       profilePageSchema
     ]
   };

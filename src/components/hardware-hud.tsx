@@ -3,6 +3,7 @@
 import { useEffect, useState, useRef } from "react";
 
 const securityLogs = [
+  "[NVIDIA-BBP] First Nepali payout via Intigriti ($2,000 · Medium) // NDA-Safe",
   "[DataCamp] Code for Nepal #1 // 66-Days Challenge OK",
   "[Audit] Bolts Army platform security assessment: 0-Crit, 2-High, 4-Med remediated",
   "[Research] WordPress SQLite #568: LIKE/GLOB flaw disclosed",

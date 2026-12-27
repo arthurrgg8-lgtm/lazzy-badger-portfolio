@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Anudit Khatri (Lazzy Badger) | Cybersecurity Researcher & Fullstack Systems Engineer";
+export const alt = "Anudit Khatri (Lazzy Badger) | First Nepali NVIDIA Bug Bounty Recipient ($2,000 · Intigriti) & Cybersecurity Researcher";
 export const size = {
   width: 1200,
   height: 630
@@ -115,7 +115,7 @@ export default async function Image() {
               lineHeight: 1.4
             }}
           >
-            Fullstack Software Engineer • AI Systems Architect • Cybersecurity Researcher • Nepal Police Hackathon Winner
+            First Nepali NVIDIA Bug Bounty Recipient ($2,000) • Cybersecurity Researcher • Fullstack &amp; AI Systems Architect
           </p>
         </div>
 
@@ -130,7 +130,7 @@ export default async function Image() {
           }}
         >
           <div style={{ display: "flex", gap: "12px" }}>
-            {["Next.js", "Python", "Rust", "Bug Bounty", "AWS", "Azure", "LoRa / ESP32"].map((tag) => (
+            {["NVIDIA $2K Bounty", "Intigriti", "Next.js", "Python", "Rust", "AWS", "LoRa / ESP32"].map((tag) => (
               <div
                 key={tag}
                 style={{
