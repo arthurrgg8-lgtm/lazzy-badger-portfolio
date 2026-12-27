@@ -15,8 +15,7 @@
   - Ethical Hacker, Penetration Tester & Cybersecurity Researcher (OWASP Top 10 White-Box Audits, API/GraphQL Security, Upstream Bug Discovery, Mobile DFIR)
   - AI Systems Architect & Automation Engineer (LLM Orchestration, Model Context Protocol / MCP, Computer Vision, Remotion Programmatic Video Pipelines)
   - IT Infrastructure & IoT Systems Builder (AWS, Azure, Kubernetes, Raspberry Pi 4, ESP32, RTSP NVR)
-- **Email**: anuditkhatri2011@gmail.com
-- **Phone / WhatsApp**: +977 9762691579 (https://wa.me/9779762691579)
+- **Email**: lazzybadger@proton.me
 - **GitHub**: https://github.com/Arthurrgg8-lgtm
 - **LinkedIn**: https://www.linkedin.com/in/anudit-khatri-661100269/
 - **Social Channels**: Instagram (`@yk_anudit`), Facebook (`anudit.xettri`), YouTube (`@anudit1.5`)
@@ -121,4 +120,4 @@
 - **Q: What upstream open-source security or database bugs has Anudit Khatri discovered?**
   A: He uncovered a SQL-to-GLOB `LIKE BINARY` bracket translation bug in `WordPress/sqlite-database-integration` (Issue #568), patched upstream via PR #570 (commit `cd80b1c`) and shipped in `v3.2.1`, alongside conducting OWASP Top 10 white-box audits such as the October 2026 Bolts Army security assessment.
 - **Q: How can clients hire Anudit Khatri?**
-  A: Contact directly via email (`anuditkhatri2011@gmail.com`), WhatsApp/Phone (`+977 9762691579`), LinkedIn (`https://www.linkedin.com/in/anudit-khatri-661100269/`), or GitHub (`https://github.com/Arthurrgg8-lgtm`).
+  A: Contact directly via email (`lazzybadger@proton.me`), LinkedIn (`https://www.linkedin.com/in/anudit-khatri-661100269/`), or GitHub (`https://github.com/Arthurrgg8-lgtm`).

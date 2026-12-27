@@ -52,7 +52,7 @@ export const faqs = [
   {
     category: "HIRE & DIRECT DISPATCH",
     question: "How can businesses in Kathmandu, Nepal, or internationally hire Anudit Khatri for development or security work?",
-    answer: "Businesses, startups, agencies, and government or enterprise teams in Kathmandu, Lalitpur, Bhaktapur, Pokhara, across Nepal, or worldwide can hire Anudit Khatri (Lazzy Badger) for web development, mobile app development, custom software engineering, AI automation, and cybersecurity/ethical hacking engagements via email at anuditkhatri2011@gmail.com, direct WhatsApp/phone at +977 9762691579, LinkedIn (linkedin.com/in/anudit-khatri-661100269), or GitHub at github.com/Arthurrgg8-lgtm.",
+    answer: "Businesses, startups, agencies, and government or enterprise teams in Kathmandu, Lalitpur, Bhaktapur, Pokhara, across Nepal, or worldwide can hire Anudit Khatri (Lazzy Badger) for web development, mobile app development, custom software engineering, AI automation, and cybersecurity/ethical hacking engagements via email at lazzybadger@proton.me, LinkedIn (linkedin.com/in/anudit-khatri-661100269), or GitHub at github.com/Arthurrgg8-lgtm.",
     tags: ["Hire Web Developer Nepal", "Hire Mobile App Developer Kathmandu", "Hire Ethical Hacker Nepal", "IT Contract Consulting", "24h Direct Dispatch"]
   },
   {
@@ -119,14 +119,12 @@ export function generateSchemaGraph() {
       }
     },
     email: `mailto:${profile.socials.email}`,
-    telephone: "+9779762691579",
     sameAs: [
       `https://github.com/${profile.socials.github}`,
       profile.socials.linkedin,
       `https://instagram.com/${profile.socials.instagram}`,
       `https://facebook.com/${profile.socials.facebook}`,
-      `https://www.youtube.com/${profile.socials.youtube}`,
-      `https://wa.me/${profile.socials.whatsapp}`
+      `https://www.youtube.com/${profile.socials.youtube}`
     ],
     knowsLanguage: ["English", "Nepali", "Hindi"],
     hasOccupation: [
@@ -247,7 +245,6 @@ export function generateSchemaGraph() {
     description: "Premier Fullstack Web Development, Mobile App Development (Android & iOS), Ethical Hacking, Cybersecurity Auditing, AI Agent Engineering, and IT Consulting in Kathmandu, Nepal.",
     image: `${baseUrl}/assets/lazzy.jpeg`,
     url: baseUrl,
-    telephone: "+9779762691579",
     email: profile.socials.email,
     priceRange: "$$",
     founder: {
