@@ -22,6 +22,9 @@ const cspHeader = `
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   typedRoutes: true,
+  images: {
+    dangerouslyAllowSVG: false,
+  },
   experimental: {
     agentUpgrade: "security",
   },
@@ -63,7 +66,7 @@ const nextConfig: NextConfig = {
           },
           {
             key: "Permissions-Policy",
-            value: "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+            value: "camera=(), microphone=(), geolocation=(), payment=(), usb=(), accelerometer=(), gyroscope=(), magnetometer=(), browsing-topics=()"
           },
           {
             key: "Cross-Origin-Opener-Policy",
@@ -72,6 +75,15 @@ const nextConfig: NextConfig = {
           {
             key: "Cross-Origin-Resource-Policy",
             value: "same-origin"
+          }
+        ]
+      },
+      {
+        source: "/opengraph-image",
+        headers: [
+          {
+            key: "Cross-Origin-Resource-Policy",
+            value: "cross-origin"
           }
         ]
       }

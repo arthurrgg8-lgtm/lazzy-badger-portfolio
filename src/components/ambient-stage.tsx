@@ -14,19 +14,16 @@ export function AmbientStage() {
       return;
     }
 
+    const moveCursorX = gsap.quickTo(cursor, "x", { duration: 0.18, ease: "power3.out" });
+    const moveCursorY = gsap.quickTo(cursor, "y", { duration: 0.18, ease: "power3.out" });
+    const moveAuraX = gsap.quickTo(aura, "x", { duration: 0.55, ease: "power3.out" });
+    const moveAuraY = gsap.quickTo(aura, "y", { duration: 0.55, ease: "power3.out" });
+
     const moveCursor = (event: PointerEvent) => {
-      gsap.to(cursor, {
-        x: event.clientX,
-        y: event.clientY,
-        duration: 0.18,
-        ease: "power3.out"
-      });
-      gsap.to(aura, {
-        x: event.clientX,
-        y: event.clientY,
-        duration: 0.55,
-        ease: "power3.out"
-      });
+      moveCursorX(event.clientX);
+      moveCursorY(event.clientY);
+      moveAuraX(event.clientX);
+      moveAuraY(event.clientY);
     };
 
     window.addEventListener("pointermove", moveCursor);

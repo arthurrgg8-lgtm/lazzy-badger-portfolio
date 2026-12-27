@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, useCallback } from "react";
+import { useEffect, useState, useCallback, useRef } from "react";
 
 const diagnosticLines = [
   "Initializing secure handshake to badger-node-pi4...",
@@ -13,22 +13,36 @@ const diagnosticLines = [
 ];
 
 export function BootScreen({ onComplete }: { onComplete: () => void }) {
-  const [visibleLines, setVisibleLines] = useState<string[]>([]);
+  const [visibleCount, setVisibleCount] = useState(0);
   const [progress, setProgress] = useState(0);
   const [isFading, setIsFading] = useState(false);
+  const launchedRef = useRef(false);
+  const fadeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  const readyToLaunch = progress === 100 && visibleLines.length >= diagnosticLines.length;
+  const visibleLines = diagnosticLines.slice(0, visibleCount);
+  const readyToLaunch = progress === 100 && visibleCount >= diagnosticLines.length;
 
   const handleLaunch = useCallback(() => {
+    if (launchedRef.current) return;
+    launchedRef.current = true;
     setIsFading(true);
-    setTimeout(() => {
+    fadeTimerRef.current = setTimeout(() => {
       onComplete();
     }, 350);
   }, [onComplete]);
 
   useEffect(() => {
+    return () => {
+      if (fadeTimerRef.current) {
+        clearTimeout(fadeTimerRef.current);
+      }
+    };
+  }, []);
+
+  useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape" || e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
         handleLaunch();
       }
     };
@@ -56,14 +70,14 @@ export function BootScreen({ onComplete }: { onComplete: () => void }) {
 
   useEffect(() => {
     // 1. Diagnostics printing timeline
-    let lineIdx = 0;
     const printInterval = setInterval(() => {
-      if (lineIdx < diagnosticLines.length) {
-        setVisibleLines((prev) => [...prev, diagnosticLines[lineIdx]]);
-        lineIdx++;
-      } else {
-        clearInterval(printInterval);
-      }
+      setVisibleCount((prev) => {
+        if (prev >= diagnosticLines.length) {
+          clearInterval(printInterval);
+          return prev;
+        }
+        return prev + 1;
+      });
     }, 180);
 
     // 2. Progress bar loader
@@ -117,7 +131,11 @@ export function BootScreen({ onComplete }: { onComplete: () => void }) {
         </div>
         <div className="flex items-center gap-3 sm:gap-4">
           <button
-            onClick={handleLaunch}
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              handleLaunch();
+            }}
             className="rounded border border-[var(--gold)]/30 bg-[var(--gold)]/10 px-2.5 py-1 sm:px-3 sm:py-1.5 text-[8.5px] sm:text-[9px] uppercase tracking-widest text-[var(--gold)] hover:bg-[var(--gold)] hover:text-black transition-colors cursor-pointer flex items-center gap-1.5"
             title="Launch system"
           >
@@ -173,7 +191,10 @@ export function BootScreen({ onComplete }: { onComplete: () => void }) {
             </div>
             <button
               type="button"
-              onClick={handleLaunch}
+              onClick={(e) => {
+                e.stopPropagation();
+                handleLaunch();
+              }}
               className="w-full sm:w-auto rounded-full border border-[var(--gold)] bg-[var(--gold)]/20 hover:bg-[var(--gold)] hover:text-black px-6 py-2.5 sm:px-8 sm:py-2.5 font-mono text-[10px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[var(--gold)] shadow-[0_0_25px_rgba(215,181,109,0.35)] transition-all duration-300 cursor-pointer flex items-center justify-center gap-2 active:scale-95 animate-pulse"
             >
               <span>▶</span>

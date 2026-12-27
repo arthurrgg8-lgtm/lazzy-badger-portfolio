@@ -16,6 +16,17 @@ import { faqs } from "@/lib/schema";
 
 const navItems = ["about", "certifications", "projects", "gallery", "faq", "contact"];
 
+function getSafeHref(url?: string): string | undefined {
+  if (!url) return undefined;
+  if (url.startsWith("/") && !url.startsWith("//")) return url;
+  try {
+    const parsed = new URL(url);
+    return parsed.protocol === "https:" || parsed.protocol === "http:" ? parsed.toString() : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 const projectDiagnostics: Record<string, { host: string; port: number; class: string }> = {
   "NVIDIA Bug Bounty Program — Verified $2,000 Payout (Intigriti)": { host: "app.intigriti.com", port: 443, class: "BOUNTY_WIN" },
   "Bolts Army Official Platform Security Audit (Code Runners Technologies)": { host: "api.boltsarmy.com", port: 443, class: "CLIENT_AUDIT" },
@@ -406,7 +417,7 @@ export default function Home() {
                     }`} />
                     
                     <div className="flex items-center justify-between border-b border-white/5 pb-2.5">
-                      <span className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/30">CORE MODULE // 0{index + 1}</span>
+                      <span className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/30">CORE MODULE // {String(index + 1).padStart(2, "0")}</span>
                       <span className={`font-mono text-[8px] uppercase tracking-[0.15em] flex items-center gap-1 ${
                         isActive ? "text-emerald-400 font-bold" : "text-[var(--gold)] group-hover:animate-pulse"
                       }`}>
@@ -1001,9 +1012,9 @@ export default function Home() {
             <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
               {[
                 { id: "ALL", label: "All Credentials", count: profile.certifications_detail.length },
-                { id: "AI", label: "AI & Agents", count: 8 },
-                { id: "Cloud", label: "Cloud & Infra", count: 7 },
-                { id: "DevTools", label: "Developer Tools", count: 5 },
+                { id: "AI", label: "AI & Agents", count: profile.certifications_detail.filter((c: { category: string }) => c.category === "AI").length },
+                { id: "Cloud", label: "Cloud & Infra", count: profile.certifications_detail.filter((c: { category: string }) => c.category === "Cloud").length },
+                { id: "DevTools", label: "Developer Tools", count: profile.certifications_detail.filter((c: { category: string }) => c.category === "DevTools").length },
               ].map((tab) => {
                 const active = certCategory === tab.id;
                 return (
@@ -1168,7 +1179,7 @@ export default function Home() {
                   )}
                 </div>
                 <div className="text-white/40 shrink-0 font-mono text-[8.5px]">
-                  {filteredCerts.length} OF 20 ACTIVE
+                  {filteredCerts.length} OF {profile.certifications_detail.length} ACTIVE
                 </div>
               </div>
             </div>
@@ -1290,7 +1301,7 @@ export default function Home() {
         <div className="mt-8 sm:mt-12 grid gap-3.5 sm:gap-6">
           {profile.projects.map((project, index) => {
             const diag = projectDiagnostics[project.name] || { host: "127.0.0.1", port: 443, class: "CORE_SYS" };
-            const projectTarget = project.url || (project.repository ? `https://${project.repository}` : undefined);
+            const projectTarget = getSafeHref(project.url || (project.repository ? `https://${project.repository}` : undefined));
             return (
               <Reveal delay={Math.min(index * 0.03, 0.3)} key={project.name}>
                 <article 
@@ -1482,7 +1493,7 @@ export default function Home() {
                     </div>
 
                     <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black via-black/50 to-transparent p-4 sm:p-6">
-                      <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/40 mb-1">INTEL_LOG // 0{index + 1}</p>
+                      <p className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/40 mb-1">INTEL_LOG // {String(index + 1).padStart(2, "0")}</p>
                       <p className="text-xs sm:text-sm uppercase tracking-[0.25em] text-[var(--gold)] font-semibold flex items-center justify-between">
                         <span>{item.label}</span>
                         <span className="text-[10px] font-mono text-white/40 font-normal">TAP TO EXPAND</span>
@@ -1538,7 +1549,7 @@ export default function Home() {
                     <div className="flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-4 min-w-0 flex-1">
                       <div className="flex items-center gap-2 shrink-0">
                         <span className="font-mono text-xs text-[var(--gold)] select-none">
-                          0{index + 1} {"//"}
+                          {String(index + 1).padStart(2, "0")} {"//"}
                         </span>
                         <span className="rounded border border-[var(--gold)]/25 bg-[var(--gold)]/10 px-2 py-0.5 font-mono text-[7.5px] sm:text-[8px] uppercase tracking-widest text-[var(--gold)]">
                           {faq.category}
@@ -1749,7 +1760,7 @@ export default function Home() {
 
           {/* Bottom Copyright & Telemetry Bar */}
           <div className="mt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-mono text-[9px] sm:text-[10px] text-white/40">
-            <div>
+            <div suppressHydrationWarning>
               © {new Date().getFullYear()} Anudit Khatri (Lazzy Badger). All rights reserved.
             </div>
             <div className="flex flex-wrap items-center gap-2 sm:gap-4 text-[8.5px] sm:text-[9px] text-white/30 uppercase tracking-wider sm:tracking-widest">

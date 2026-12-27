@@ -83,13 +83,17 @@ export function ScrollOrchestrator() {
         ScrollTrigger.refresh();
       }, 400);
 
+      let cancelled = false;
       if (document.fonts) {
         document.fonts.ready.then(() => {
-          ScrollTrigger.refresh();
+          if (!cancelled) {
+            ScrollTrigger.refresh();
+          }
         });
       }
 
       return () => {
+        cancelled = true;
         clearTimeout(refreshTimer);
         tiltCleanups.forEach((cleanup) => cleanup());
       };
