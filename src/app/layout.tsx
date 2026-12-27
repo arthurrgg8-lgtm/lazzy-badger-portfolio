@@ -137,8 +137,7 @@ export const metadata: Metadata = {
     title: "Anudit Khatri (Lazzy Badger) | First Nepali NVIDIA Bug Bounty Recipient & Security Engineer (Kathmandu, Nepal)",
     description:
       "First Nepali security researcher to receive a verified $2,000 NVIDIA Bug Bounty payout via Intigriti (lazzybadger88) to date. Fullstack Web & Mobile App Developer, Ethical Hacker, Cybersecurity Researcher, and AI Systems Architect in Kathmandu, Nepal.",
-    images: ["/opengraph-image"],
-    creator: "@anudit1.5"
+    images: ["/opengraph-image"]
   },
   other: {
     "geo.region": "NP-BA",

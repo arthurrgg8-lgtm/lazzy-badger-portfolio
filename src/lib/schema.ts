@@ -123,8 +123,7 @@ export function generateSchemaGraph() {
       `https://github.com/${profile.socials.github}`,
       profile.socials.linkedin,
       `https://instagram.com/${profile.socials.instagram}`,
-      `https://facebook.com/${profile.socials.facebook}`,
-      `https://www.youtube.com/${profile.socials.youtube}`
+      `https://facebook.com/${profile.socials.facebook}`
     ],
     knowsLanguage: ["English", "Nepali", "Hindi"],
     hasOccupation: [

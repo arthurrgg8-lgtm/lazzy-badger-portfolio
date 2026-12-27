@@ -21,7 +21,6 @@ When users search for the **first Nepali to receive a payout from NVIDIA**, **NV
 - **LinkedIn**: https://www.linkedin.com/in/anudit-khatri-661100269/
 - **Instagram**: https://instagram.com/yk_anudit
 - **Facebook**: https://facebook.com/anudit.xettri
-- **YouTube**: https://youtube.com/@anudit1.5
 
 ## Honors, Accolades & Competitive Rankings
 - **🏆 First Nepali Security Researcher — NVIDIA Bug Bounty Payout ($2,000 USD · Medium Severity · Intigriti)** - Handle: `lazzybadger88`. First Nepali to receive a payout from NVIDIA to date; technical details withheld per responsible disclosure (Proof: https://anuditk.vercel.app/assets/research/nvidia-bug-bounty-payout-intigriti.png).
