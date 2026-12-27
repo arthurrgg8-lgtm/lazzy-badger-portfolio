@@ -193,14 +193,29 @@ export default function Home() {
     return () => clearInterval(pingInterval);
   }, [isBooted]);
 
-  // Universal failsafe: ensure site is never permanently hidden under any browser condition
+  // Skip boot screen for repeat visits in same session or reduced motion, and keep short failsafe
   useEffect(() => {
+    let rafId: number | null = null;
+    try {
+      const alreadyBooted = sessionStorage.getItem("badger_booted") === "1";
+      const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (alreadyBooted || prefersReducedMotion) {
+        rafId = requestAnimationFrame(() => {
+          setIsBooted(true);
+          setStartScramble(true);
+        });
+      }
+    } catch {
+      // Ignore storage/matchMedia access issues
+    }
+
     const failsafeTimer = setTimeout(() => {
       setIsBooted(true);
       setStartScramble(true);
-    }, 3200);
+    }, 1400);
 
     return () => {
+      if (rafId !== null) cancelAnimationFrame(rafId);
       clearTimeout(failsafeTimer);
     };
   }, []);
@@ -210,6 +225,11 @@ export default function Home() {
       {!isBooted && (
         <BootScreen
           onComplete={() => {
+            try {
+              sessionStorage.setItem("badger_booted", "1");
+            } catch {
+              // Ignore storage errors
+            }
             setIsBooted(true);
             setStartScramble(true);
           }}
@@ -338,6 +358,9 @@ export default function Home() {
             <span className="sr-only">Anudit Khatri (Lazzy Badger) — Premier Fullstack Web Developer, Mobile App Developer (Android &amp; iOS), Ethical Hacker, Cybersecurity Researcher, AI Systems Architect &amp; IT Specialist in Kathmandu, Nepal</span>
             <ScrambleText text={profile.identity.brand_name} trigger={startScramble} />
           </h1>
+          <p className="mt-2.5 sm:mt-3 font-mono text-[11px] sm:text-xs uppercase tracking-[0.18em] text-[var(--gold)]">
+            Anudit Khatri — Fullstack, AI &amp; Cybersecurity Engineer · Kathmandu, Nepal
+          </p>
           <p className="mt-3.5 sm:mt-6 max-w-2xl text-sm sm:text-base md:text-lg leading-relaxed text-white/70">
             {profile.about.persona}
           </p>
@@ -1456,8 +1479,6 @@ export default function Home() {
         className="section-shell relative z-10 py-16 sm:py-24 scroll-mt-20"
         id="faq"
         aria-labelledby="faq-heading"
-        itemScope
-        itemType="https://schema.org/FAQPage"
       >
         <Reveal>
           <p className="text-xs uppercase tracking-[0.3em] sm:tracking-[0.36em] text-[var(--gold)] font-mono">intelligence // faq_briefing</p>
@@ -1473,9 +1494,6 @@ export default function Home() {
             return (
               <Reveal delay={index * 0.04} key={faq.question}>
                 <article
-                  itemScope
-                  itemProp="mainEntity"
-                  itemType="https://schema.org/Question"
                   className={`glass group rounded-xl sm:rounded-2xl border transition-all duration-300 overflow-hidden ${
                     isOpen
                       ? "border-[var(--gold)]/50 bg-black/50 shadow-[0_0_20px_rgba(215,181,109,0.12)]"
@@ -1500,7 +1518,6 @@ export default function Home() {
                         </span>
                       </div>
                       <h3
-                        itemProp="name"
                         className={`text-sm sm:text-base md:text-lg font-semibold font-display tracking-wide transition-colors leading-snug ${
                           isOpen ? "text-[var(--gold)]" : "text-[var(--cream)] group-hover:text-[var(--gold)]"
                         }`}
@@ -1520,14 +1537,11 @@ export default function Home() {
                   </button>
 
                   <div
-                    itemScope
-                    itemProp="acceptedAnswer"
-                    itemType="https://schema.org/Answer"
                     className={`px-4 pb-4 sm:px-5 sm:pb-5 pt-0 border-t border-white/5 mt-1 ${
                       isOpen ? "block" : "hidden"
                     }`}
                   >
-                    <p itemProp="text" className="text-xs sm:text-sm leading-relaxed text-white/75 pt-3">
+                    <p className="text-xs sm:text-sm leading-relaxed text-white/75 pt-3">
                       {faq.answer}
                     </p>
                     {faq.tags && (

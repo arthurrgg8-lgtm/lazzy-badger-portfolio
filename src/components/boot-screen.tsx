@@ -28,7 +28,7 @@ export function BootScreen({ onComplete }: { onComplete: () => void }) {
     setIsFading(true);
     fadeTimerRef.current = setTimeout(() => {
       onComplete();
-    }, 350);
+    }, 220);
   }, [onComplete]);
 
   useEffect(() => {
@@ -55,16 +55,16 @@ export function BootScreen({ onComplete }: { onComplete: () => void }) {
     if (readyToLaunch) {
       const autoTimer = setTimeout(() => {
         handleLaunch();
-      }, 900);
+      }, 180);
       return () => clearTimeout(autoTimer);
     }
   }, [readyToLaunch, handleLaunch]);
 
-  // Safety fallback: guaranteed entrance after 3.2s so no user is ever locked on loading
+  // Safety fallback: guaranteed entrance after 1.2s so no user is ever locked on loading
   useEffect(() => {
     const safetyTimer = setTimeout(() => {
       handleLaunch();
-    }, 3200);
+    }, 1200);
     return () => clearTimeout(safetyTimer);
   }, [handleLaunch]);
 
@@ -78,7 +78,7 @@ export function BootScreen({ onComplete }: { onComplete: () => void }) {
         }
         return prev + 1;
       });
-    }, 180);
+    }, 70);
 
     // 2. Progress bar loader
     const progressInterval = setInterval(() => {
@@ -88,10 +88,10 @@ export function BootScreen({ onComplete }: { onComplete: () => void }) {
           return 100;
         }
         // Random progress jumps
-        const jump = Math.floor(Math.random() * 8) + 5;
+        const jump = Math.floor(Math.random() * 12) + 10;
         return Math.min(100, prev + jump);
       });
-    }, 60);
+    }, 25);
 
     return () => {
       clearInterval(printInterval);
@@ -101,6 +101,7 @@ export function BootScreen({ onComplete }: { onComplete: () => void }) {
 
   return (
     <div
+      aria-hidden="true"
       onClick={handleLaunch}
       className={`fixed inset-0 z-50 flex flex-col justify-between bg-[#030406] p-4 sm:p-6 font-mono text-[10px] sm:text-[11px] leading-relaxed tracking-wider text-[var(--cream)] transition-all duration-700 ease-in-out md:p-12 cursor-pointer ${
         isFading ? "pointer-events-none scale-105 opacity-0 blur-md" : "opacity-100"

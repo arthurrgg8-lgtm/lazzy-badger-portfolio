@@ -350,8 +350,8 @@ export function generateSchemaGraph() {
     description:
       "Upstream query-translation bug discovery in WordPress/sqlite-database-integration (#568) showing asymmetric false positives and false negatives on LIKE BINARY patterns with literal '['. Patched via PR #570 (commit cd80b1c) and shipped in v3.2.1.",
     url: "https://github.com/WordPress/sqlite-database-integration/issues/568",
-    datePublished: "2026-10-24",
-    dateModified: "2026-12-10",
+    datePublished: "2026-10-24T00:00:00+05:45",
+    dateModified: "2026-12-10T21:13:00+05:45",
     author: {
       "@id": `${baseUrl}/#person`
     },
@@ -370,8 +370,8 @@ export function generateSchemaGraph() {
     name: `${profile.identity.name} (${profile.identity.brand_name}) - Technical Portfolio`,
     description: profile.about.persona,
     inLanguage: "en-US",
-    dateCreated: "2026-05-18",
-    dateModified: "2026-12-27",
+    dateCreated: "2026-05-18T00:00:00+05:45",
+    dateModified: "2026-12-27T15:35:00+05:45",
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: ["h1", "#intigriti-finding", "#about", "#faq"]

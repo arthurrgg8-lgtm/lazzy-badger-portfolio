@@ -20,11 +20,11 @@ const baseUrl = "https://anuditk.vercel.app";
 export const metadata: Metadata = {
   metadataBase: new URL(baseUrl),
   title: {
-    default: "Anudit Khatri (Lazzy Badger) | Best Web, Mobile App Developer, Ethical Hacker & Cybersecurity Expert in Kathmandu, Nepal",
-    template: "%s | Anudit Khatri (Lazzy Badger) — Kathmandu, Nepal"
+    default: "Anudit Khatri (Lazzy Badger) | Web, AI & Security Engineer",
+    template: "%s | Anudit Khatri (Lazzy Badger)"
   },
   description:
-    "Official portfolio of Anudit Khatri (Lazzy Badger) — Premier Fullstack Web Developer, Mobile App Developer (Android & iOS), Ethical Hacker, Cybersecurity Researcher (Intigriti coordinated disclosure), AI Systems Architect, and IT Consultant in Kathmandu, Nepal. 2nd Place Nepal Police Hackathon 2083 Winner & #1 All-Time DataCamp Leaderboard. Available for custom software, web, mobile app, AI, and security engineering.",
+    "Anudit Khatri (Lazzy Badger) — Fullstack Web, Mobile, AI & Cybersecurity Engineer in Kathmandu, Nepal. Nepal Police Hackathon Winner & #1 DataCamp Nepal.",
   keywords: [
     "Anudit Khatri",
     "Lazzy Badger",
@@ -107,9 +107,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    title: "Anudit Khatri (Lazzy Badger) | Best Web, Mobile App Developer, Ethical Hacker & IT Expert in Kathmandu, Nepal",
+    title: "Anudit Khatri (Lazzy Badger) | Web, AI & Security Engineer",
     description:
-      "Premier Fullstack Web & Mobile App Developer, Ethical Hacker, Cybersecurity Researcher (Intigriti coordinated disclosure), and AI Systems Architect in Kathmandu, Nepal. 2nd Place Nepal Police Hackathon Winner & #1 All-Time DataCamp Leaderboard.",
+      "Anudit Khatri (Lazzy Badger) — Fullstack Web, Mobile, AI & Cybersecurity Engineer in Kathmandu, Nepal. Nepal Police Hackathon Winner & #1 DataCamp Nepal.",
     url: baseUrl,
     siteName: "Anudit Khatri (Lazzy Badger) - Technical Engineering Portfolio",
     locale: "en_US",
@@ -125,9 +125,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Anudit Khatri (Lazzy Badger) | Web, Mobile App, AI & Cybersecurity Engineer (Kathmandu, Nepal)",
+    title: "Anudit Khatri (Lazzy Badger) | Web, AI & Security Engineer",
     description:
-      "Premier Fullstack Web & Mobile App Developer, Ethical Hacker, Cybersecurity Researcher (Intigriti coordinated disclosure), and AI Systems Architect in Kathmandu, Nepal. 2nd Place Nepal Police Hackathon Winner & #1 All-Time DataCamp Leaderboard.",
+      "Anudit Khatri (Lazzy Badger) — Fullstack Web, Mobile, AI & Cybersecurity Engineer in Kathmandu, Nepal. Nepal Police Hackathon Winner & #1 DataCamp Nepal.",
     images: ["/opengraph-image"]
   },
   other: {
