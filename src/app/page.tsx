@@ -12,6 +12,7 @@ import { ScrambleText } from "@/components/scramble-text";
 import { HardwareHud } from "@/components/hardware-hud";
 import { ProfileScanner } from "@/components/profile-scanner";
 import { NavLink } from "@/components/nav-link";
+import { TrustedMarquee } from "@/components/trusted-marquee";
 import { faqs } from "@/lib/schema";
 
 const navItems = ["about", "certifications", "projects", "gallery", "faq", "contact"];
@@ -379,6 +380,8 @@ export default function Home() {
           <ProfileScanner />
         </Reveal>
       </section>
+
+      <TrustedMarquee />
 
       <section className="section-shell relative z-10 py-16 sm:py-24 scroll-mt-20" id="about">
         <Reveal>
