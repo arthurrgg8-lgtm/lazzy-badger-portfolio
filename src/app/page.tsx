@@ -47,7 +47,6 @@ const galleryIntel: Record<string, string> = {
   "ZONTES350 T": "LAT: 27.6815° N // LNG: 85.3182° E",
   "NATURE": "LAT: 27.8105° N // LNG: 85.2917° E",
   "PANCHPOKHARI": "LAT: 28.0264° N // LNG: 85.7104° E",
-  "CHILLINN": "LAT: 27.7028° N // LNG: 85.3195° E",
   "PILOT BABA ASHRAM RUNNING": "LAT: 27.6384° N // LNG: 85.4290° E",
   "SQUAD": "LAT: 27.7408° N // LNG: 85.3325° E",
   "COLLEGE SQUAD": "LAT: 27.6890° N // LNG: 85.3204° E"
