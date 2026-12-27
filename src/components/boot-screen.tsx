@@ -126,7 +126,6 @@ export function BootScreen({ onComplete }: { onComplete: () => void }) {
       {/* Top Header */}
       <div className="flex items-center justify-between border-b border-[var(--gold)]/10 pb-3 sm:pb-4">
         <div className="flex items-center gap-2 sm:gap-3">
-          <div className="h-1.5 w-1.5 sm:h-2 sm:w-2 animate-ping rounded-full bg-[var(--gold)]" />
           <span className="font-semibold uppercase tracking-[0.16em] sm:tracking-[0.24em] text-[var(--gold)] text-[10px] sm:text-[11px]">BADGERSEC SHELL v1.4.0</span>
         </div>
         <div className="flex items-center gap-3 sm:gap-4">
@@ -186,7 +185,6 @@ export function BootScreen({ onComplete }: { onComplete: () => void }) {
           {/* Launch Gate */}
           <div className="mt-2 flex flex-col sm:flex-row items-center justify-between gap-3 pt-1">
             <div className="font-mono text-[9px] text-white/50 flex items-center gap-2 text-center sm:text-left">
-              <span className="h-2 w-2 rounded-full bg-[var(--gold)] animate-pulse shrink-0" />
               <span>CLICK TO ENTER SYSTEM</span>
             </div>
             <button
@@ -195,7 +193,7 @@ export function BootScreen({ onComplete }: { onComplete: () => void }) {
                 e.stopPropagation();
                 handleLaunch();
               }}
-              className="w-full sm:w-auto rounded-full border border-[var(--gold)] bg-[var(--gold)]/20 hover:bg-[var(--gold)] hover:text-black px-6 py-2.5 sm:px-8 sm:py-2.5 font-mono text-[10px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[var(--gold)] shadow-[0_0_25px_rgba(215,181,109,0.35)] transition-all duration-300 cursor-pointer flex items-center justify-center gap-2 active:scale-95 animate-pulse"
+              className="w-full sm:w-auto rounded-full border border-[var(--gold)] bg-[var(--gold)]/20 hover:bg-[var(--gold)] hover:text-black px-6 py-2.5 sm:px-8 sm:py-2.5 font-mono text-[10px] sm:text-xs font-bold uppercase tracking-[0.22em] text-[var(--gold)] shadow-[0_0_25px_rgba(215,181,109,0.35)] transition-all duration-300 cursor-pointer flex items-center justify-center gap-2 active:scale-95"
             >
               <span>▶</span>
               <span>INITIALIZE SYSTEM</span>

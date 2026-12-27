@@ -33,7 +33,6 @@ export function ProfileScanner() {
           {/* Top Row */}
           <div className="flex justify-between items-start">
             <div className="flex items-center gap-1.5 bg-black/60 backdrop-blur-md px-2 py-0.5 sm:px-2.5 sm:py-1 rounded border border-white/5">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
               <span>NODE_ACTIVE</span>
             </div>
             <div className="bg-black/60 backdrop-blur-md px-2 py-0.5 sm:px-2.5 sm:py-1 rounded border border-white/5 flex items-center gap-1">

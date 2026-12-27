@@ -50,14 +50,6 @@ export default async function Image() {
           }}
         >
           <div style={{ display: "flex", alignItems: "center", gap: "14px" }}>
-            <div
-              style={{
-                width: "14px",
-                height: "14px",
-                borderRadius: "50%",
-                backgroundColor: "#d7b56d"
-              }}
-            />
             <span
               style={{
                 color: "#d7b56d",

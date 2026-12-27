@@ -84,7 +84,6 @@ export function HardwareHud() {
       {/* Header Info */}
       <div className="flex items-center justify-between border-b border-white/5 pb-2.5 sm:pb-3">
         <div className="flex items-center gap-2">
-          <div className="h-1.5 w-1.5 rounded-full bg-[var(--gold)]" />
           <span className="font-mono text-[8.5px] sm:text-[9px] uppercase tracking-[0.16em] sm:tracking-[0.2em] text-[var(--cream)]">NODE: badger-node-pi4</span>
         </div>
         <span className="font-mono text-[7.5px] sm:text-[8px] uppercase tracking-[0.12em] sm:tracking-[0.15em] text-white/40">SYS_TELEMETRY: ACTIVE</span>

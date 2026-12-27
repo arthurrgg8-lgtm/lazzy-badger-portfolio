@@ -249,7 +249,6 @@ export default function Home() {
             </Link>
             <div className="hidden items-center gap-3 xl:gap-4 border-l border-white/10 pl-4 xl:pl-6 lg:flex whitespace-nowrap shrink-0">
               <div className="flex items-center gap-2">
-                <div className="h-1.5 w-1.5 rounded-full bg-[var(--gold)]" />
                 <span className="text-[10px] uppercase tracking-[0.16em] text-white/40 whitespace-nowrap">System: Online</span>
               </div>
               <div className="h-3 w-px bg-white/10" />
@@ -328,11 +327,9 @@ export default function Home() {
             href="#intigriti-finding"
             className="mb-3 inline-flex w-fit max-w-full items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-500/10 px-3 py-1 font-mono text-[8.5px] sm:text-[9.5px] uppercase tracking-[0.14em] sm:tracking-[0.18em] text-emerald-300 shadow-[0_0_20px_rgba(16,185,129,0.18)] transition-all duration-300 hover:border-[var(--gold)] hover:bg-[var(--gold)]/15 hover:text-[var(--gold)]"
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse shrink-0" />
             <span className="truncate">INTIGRITI BUG BOUNTY // VALIDATED MEDIUM-SEVERITY FINDING · DISCLOSURE PENDING ↗</span>
           </a>
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1 mb-2.5 sm:mb-3 max-w-full">
-            <span className="h-1.5 w-1.5 rounded-full bg-[var(--gold)] animate-pulse shrink-0" />
             <span className="font-mono text-[8px] xs:text-[8.5px] sm:text-[9.5px] uppercase tracking-[0.14em] sm:tracking-[0.22em] text-[var(--gold)] break-words leading-tight">
               SYSTEM_ARCHITECT // IOT_BUILDER // CYBERSECURITY_RESEARCHER
             </span>
@@ -382,7 +379,6 @@ export default function Home() {
               {/* Operative Ethos Callout Box */}
               <div className="mt-5 rounded-xl border border-[var(--gold)]/25 bg-gradient-to-r from-[rgba(215,181,109,0.08)] via-black/40 to-transparent p-3.5 sm:p-4">
                 <div className="flex items-center gap-2 mb-1.5 font-mono text-[8.5px] uppercase tracking-widest text-[var(--gold)]">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[var(--gold)] animate-pulse" />
                   <span>OPERATIVE ETHOS // EXPLORATION HORIZON</span>
                 </div>
                 <p className="font-display italic text-xs sm:text-[13px] text-[var(--cream)] leading-relaxed">
@@ -416,9 +412,8 @@ export default function Home() {
                     <div className="flex items-center justify-between border-b border-white/5 pb-2.5">
                       <span className="font-mono text-[8px] uppercase tracking-[0.2em] text-white/30">CORE MODULE // {String(index + 1).padStart(2, "0")}</span>
                       <span className={`font-mono text-[8px] uppercase tracking-[0.15em] flex items-center gap-1 ${
-                        isActive ? "text-emerald-400 font-bold" : "text-[var(--gold)] group-hover:animate-pulse"
+                        isActive ? "text-emerald-400 font-bold" : "text-[var(--gold)]"
                       }`}>
-                        <span className={`h-1.5 w-1.5 rounded-full ${isActive ? "bg-emerald-400 animate-ping" : "bg-[var(--gold)]"}`} />
                         {isActive ? "DIAGNOSTIC ENGAGED" : "Active"}
                       </span>
                     </div>
@@ -468,7 +463,6 @@ export default function Home() {
             <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5 sm:pb-6 mb-6 sm:mb-8">
               <div>
                 <div className="flex items-center gap-2 mb-2">
-                  <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
                   <span className="font-mono text-[9px] sm:text-[10px] uppercase tracking-[0.2em] sm:tracking-[0.3em] text-[var(--gold)]">INTELLIGENCE BRIEFING // SECURITY AUDITS &amp; UPSTREAM RESEARCH</span>
                 </div>
                 <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold font-display text-[var(--cream)] tracking-tight">
@@ -481,7 +475,6 @@ export default function Home() {
                   <span>Intigriti Finding (Medium · Disclosure Pending)</span>
                 </span>
                 <span className="rounded-full border border-amber-400/40 bg-amber-400/10 px-3 py-1 text-amber-300 uppercase tracking-wider sm:tracking-widest font-semibold flex items-center gap-1.5">
-                  <span className="h-1.5 w-1.5 rounded-full bg-amber-400 animate-pulse" />
                   <span>Recent: Bolts Army (Oct 2026)</span>
                 </span>
                 <span className="rounded-full border border-emerald-400/40 bg-emerald-400/10 px-3 py-1 text-emerald-400 uppercase tracking-wider sm:tracking-widest font-semibold">
@@ -502,7 +495,6 @@ export default function Home() {
                 >
                   <div className="flex flex-wrap items-center justify-between gap-1.5 font-mono text-[8.5px] sm:text-[9px] text-white/50 mb-2.5 border-b border-emerald-400/20 pb-2">
                     <div className="flex items-center gap-2">
-                      <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
                       <span className="text-emerald-300 uppercase tracking-wider font-semibold">00 // MILESTONE — COORDINATED DISCLOSURE</span>
                     </div>
                     <span className="rounded bg-emerald-500/15 px-2 py-0.5 text-[8px] text-emerald-300 border border-emerald-400/40 font-semibold uppercase">MEDIUM</span>
@@ -535,7 +527,6 @@ export default function Home() {
                 <div className="rounded-xl sm:rounded-2xl border border-[rgba(215,181,109,0.32)] bg-gradient-to-br from-[rgba(215,181,109,0.06)] via-black/45 to-transparent p-4 sm:p-6 relative shadow-[0_0_25px_rgba(215,181,109,0.06)]">
                   <div className="flex flex-wrap items-center justify-between gap-1.5 font-mono text-[8.5px] sm:text-[9px] text-white/40 mb-2.5 border-b border-white/5 pb-2">
                     <div className="flex items-center gap-2">
-                      <span className="h-1.5 w-1.5 rounded-full bg-[var(--gold)] animate-pulse" />
                       <span className="text-[var(--gold)] uppercase tracking-wider font-semibold">01 // RECENT CLIENT SECURITY AUDIT (OCT 27, 2026)</span>
                     </div>
                     <span className="rounded bg-[var(--gold)]/10 px-2 py-0.5 text-[8px] text-[var(--gold)] border border-[var(--gold)]/30 font-semibold uppercase">COMPLETED &amp; DELIVERED</span>
@@ -661,7 +652,6 @@ export default function Home() {
                         : "text-emerald-300/80 hover:text-emerald-200 hover:bg-emerald-500/10"
                     }`}
                   >
-                    <span className="h-1.5 w-1.5 rounded-full bg-current" />
                     <span>00 // INTIGRITI FINDING</span>
                   </button>
                   <button
@@ -675,7 +665,6 @@ export default function Home() {
                         : "text-white/60 hover:text-white hover:bg-white/5"
                     }`}
                   >
-                    <span className="h-1.5 w-1.5 rounded-full bg-current" />
                     <span>01 // GitHub Audit #4</span>
                   </button>
                   <button
@@ -689,7 +678,6 @@ export default function Home() {
                         : "text-white/60 hover:text-white hover:bg-white/5"
                     }`}
                   >
-                    <span className="h-1.5 w-1.5 rounded-full bg-current" />
                     <span>02 // Client Disclosure</span>
                   </button>
                   <button
@@ -703,7 +691,6 @@ export default function Home() {
                         : "text-white/60 hover:text-white hover:bg-white/5"
                     }`}
                   >
-                    <span className="h-1.5 w-1.5 rounded-full bg-current" />
                     <span>03 // WP Core SQLite #568</span>
                   </button>
                 </div>
@@ -711,7 +698,6 @@ export default function Home() {
                 {/* HUD Banner Header */}
                 <div className="mb-2 flex items-center justify-between gap-1.5 rounded bg-black/85 px-2.5 py-1 font-mono text-[7.5px] sm:text-[8px] text-[var(--gold)] backdrop-blur-md border border-white/10 truncate">
                   <div className="flex items-center gap-1.5 shrink-0">
-                    <span className="h-1.5 w-1.5 rounded-full bg-[var(--gold)] shrink-0 animate-pulse" />
                     <span className="truncate max-w-[280px] sm:max-w-none">{securityProofs[securityProofTab].target}</span>
                   </div>
                   <span className="text-white/30 hidden sm:inline truncate">{securityProofs[securityProofTab].tag}</span>
@@ -847,7 +833,6 @@ export default function Home() {
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4 border-b border-white/10 pb-4 sm:pb-6 mb-5 sm:mb-8">
               <div>
                 <div className="flex items-center gap-2 mb-1.5">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[var(--gold)]" />
                   <span className="font-mono text-[9px] sm:text-[10px] uppercase tracking-[0.2em] sm:tracking-[0.3em] text-[var(--gold)]">HALL OF FAME // COMPETITIVE RANKINGS &amp; PLATFORM TELEMETRY</span>
                 </div>
                 <h3 className="text-xl sm:text-3xl lg:text-4xl font-bold font-display text-[var(--cream)] tracking-tight">
@@ -948,7 +933,6 @@ export default function Home() {
 
                 <div className="group relative rounded-xl sm:rounded-2xl border border-white/10 bg-black/60 p-2 sm:p-3 overflow-hidden shadow-2xl transition-all duration-500 hover:border-[var(--gold)]/50">
                   <div className="absolute top-2.5 left-2.5 sm:top-4 sm:left-4 z-20 flex items-center gap-1.5 sm:gap-2 rounded bg-black/85 px-2 py-0.5 sm:px-2.5 sm:py-1 font-mono text-[7.5px] sm:text-[8px] text-[var(--gold)] backdrop-blur-md border border-white/10 max-w-[calc(100%-1.25rem)] truncate">
-                    <span className="h-1.5 w-1.5 rounded-full bg-[var(--gold)] shrink-0" />
                     <span className="truncate">
                       {datacampProofTab === "activity"
                         ? "DATACAMP // ACTIVITY TELEMETRY // 179 COURSES • 120 PROJECTS"
@@ -1089,7 +1073,6 @@ export default function Home() {
                       className={`relative flex h-9 w-9 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-full border transition-transform duration-300 group-hover:scale-105 shadow-sm ${theme.border} ${theme.bg} ${theme.text} ring-1 ${theme.ring}`}
                     >
                       <CertCategoryIcon category={cert.category} className="h-4.5 w-4.5 sm:h-5 sm:w-5" />
-                      <span className={`absolute -bottom-0.5 -right-0.5 h-2 w-2 rounded-full border border-black ${theme.dot}`} />
                     </div>
 
                     {/* Meta info */}
@@ -1142,7 +1125,6 @@ export default function Home() {
                       }`}
                     >
                       <CertCategoryIcon category={cert.category} className="h-5 w-5 sm:h-5.5 sm:w-5.5" />
-                      <span className={`absolute -bottom-0.5 -right-0.5 h-2 w-2 rounded-full border border-black ${theme.dot}`} />
                       <span className="sr-only">{cert.name}</span>
                     </a>
                   );
@@ -1152,7 +1134,6 @@ export default function Home() {
               {/* HUD Telemetry Ticker for Circles View */}
               <div className="mt-4 pt-3 border-t border-white/10 flex items-center justify-between gap-2 font-mono text-[9px] sm:text-[10px]">
                 <div className="flex items-center gap-2 min-w-0 flex-1 truncate">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[var(--gold)] animate-pulse shrink-0" />
                   {activeCertHover ? (
                     <span className="text-[var(--cream)] truncate">
                       <span className="text-[var(--gold)] font-bold">INSPECTING:</span> {activeCertHover}
@@ -1190,7 +1171,6 @@ export default function Home() {
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 sm:gap-4 border-b border-white/10 pb-4 sm:pb-6 mb-5 sm:mb-8">
               <div>
                 <div className="flex items-center gap-2 mb-1.5">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[var(--gold)]" />
                   <span className="font-mono text-[8.5px] sm:text-[10px] uppercase tracking-[0.2em] sm:tracking-[0.3em] text-[var(--gold)]">CUSTOM TOOLING ARSENAL // OFFENSIVE &amp; DFIR</span>
                 </div>
                 <h3 className="text-xl sm:text-3xl lg:text-4xl font-bold font-display text-[var(--cream)] tracking-tight">
@@ -1255,7 +1235,6 @@ export default function Home() {
               {/* Verified Tooling Screenshot Showcase */}
               <div className="group relative rounded-xl sm:rounded-2xl border border-white/10 bg-black/60 p-2 sm:p-3 overflow-hidden shadow-2xl transition-all duration-500 hover:border-[var(--gold)]/50">
                 <div className="absolute top-2.5 left-2.5 sm:top-4 sm:left-4 z-20 flex items-center gap-1.5 sm:gap-2 rounded bg-black/85 px-2 py-0.5 sm:px-2.5 sm:py-1 font-mono text-[7.5px] sm:text-[8px] text-[var(--gold)] backdrop-blur-md border border-white/10 max-w-[calc(100%-1.25rem)] truncate">
-                  <span className="h-1.5 w-1.5 rounded-full bg-[var(--gold)] shrink-0" />
                   <span className="truncate">GITHUB: arthurrgg8-lgtm // TOOLING REPOSITORIES</span>
                 </div>
                 <div className="relative aspect-[16/10] w-full overflow-hidden rounded-lg sm:rounded-xl">
@@ -1336,15 +1315,6 @@ export default function Home() {
                           ? "border-[var(--gold)]/40 bg-[rgba(215,181,109,0.1)] text-[var(--gold)]"
                           : "border-blue-400/30 bg-blue-400/10 text-blue-400"
                       }`}>
-                        <span className={`h-1.5 w-1.5 rounded-full ${
-                          project.status === "Disclosure Pending" || project.status === "Live" || project.status.startsWith("Fixed")
-                            ? "bg-emerald-400"
-                            : project.status === "Audited"
-                            ? "bg-amber-300"
-                            : project.status === "In Development" || project.status === "2nd Place"
-                            ? "bg-[var(--gold)]"
-                            : "bg-blue-400"
-                        }`} />
                         {project.status}
                       </span>
                     )}
@@ -1382,15 +1352,6 @@ export default function Home() {
                             ? "border-[var(--gold)]/40 bg-[rgba(215,181,109,0.06)] text-[var(--gold)]"
                             : "border-blue-400/30 bg-blue-400/5 text-blue-400"
                         }`}>
-                          <span className={`h-1.5 w-1.5 rounded-full ${
-                            project.status === "Disclosure Pending" || project.status === "Live" || project.status.startsWith("Fixed")
-                              ? "bg-emerald-400"
-                              : project.status === "Audited"
-                              ? "bg-amber-300"
-                              : project.status === "In Development" || project.status === "2nd Place"
-                              ? "bg-[var(--gold)]"
-                              : "bg-blue-400"
-                          }`} />
                           {project.status}
                         </span>
                       ) : null}
@@ -1414,7 +1375,6 @@ export default function Home() {
                   {/* Action Footer */}
                   <div className="mt-3 md:mt-0 flex items-center justify-between md:justify-end border-t border-white/5 pt-2.5 md:border-t-0 md:pt-0">
                     <span className="font-mono text-[8px] uppercase tracking-wider text-white/35 md:hidden flex items-center gap-1.5">
-                      <span className="h-1 w-1 rounded-full bg-[var(--gold)]/60" />
                       {projectTarget ? (projectTarget.endsWith(".png") ? "VERIFIED PROOF" : projectTarget.includes("github.com") ? "SOURCE CODE" : "LIVE SYSTEM") : "INTERNAL SYSTEM"}
                     </span>
                     {projectTarget ? (
@@ -1441,7 +1401,6 @@ export default function Home() {
                 <h2 className="font-display mt-2 sm:mt-3 max-w-3xl text-3xl sm:text-5xl md:text-6xl tracking-[-0.04em]">MEMORIES</h2>
               </div>
               <p className="font-mono text-[8.5px] sm:text-[9px] uppercase tracking-widest text-white/40 flex items-center gap-2">
-                <span className="inline-block h-1.5 w-1.5 rounded-full bg-[var(--gold)] animate-pulse" />
                 <span>Swipe horizontally</span>
                 <span className="text-xs">→</span>
               </p>
@@ -1693,7 +1652,6 @@ export default function Home() {
                 Premier Fullstack Web Developer, Mobile App Developer (Android &amp; iOS), Ethical Hacker, Cybersecurity Researcher, AI Systems Architect, and IT Consultant based in Kathmandu, Nepal. Dedicated to mission-critical software engineering, local-first autonomy, and edge runtime security.
               </p>
               <div className="flex items-center gap-2 font-mono text-[8.5px] sm:text-[9px] text-[var(--gold)]">
-                <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 shrink-0" />
                 <span>AVAILABLE FOR KATHMANDU, NEPAL &amp; GLOBAL CONTRACTS</span>
               </div>
             </div>
@@ -1774,7 +1732,6 @@ export default function Home() {
             {/* Modal Header */}
             <div className="flex items-center justify-between border-b border-white/10 px-4 sm:px-6 py-3 sm:py-3.5 bg-black/70 font-mono text-[9px] sm:text-xs">
               <div className="flex items-center gap-2 text-[var(--gold)] min-w-0">
-                <span className="h-2 w-2 rounded-full bg-[var(--gold)] animate-pulse shrink-0" />
                 <span className="font-bold tracking-widest uppercase truncate">FIELD INTEL // {activeGalleryModal.label}</span>
               </div>
               <div className="flex items-center gap-3 sm:gap-4 shrink-0">
@@ -1921,7 +1878,6 @@ function getCertTheme(category: string) {
       text: "text-[var(--gold)]",
       ring: "ring-[var(--gold)]/20",
       glow: "shadow-[0_0_15px_rgba(215,181,109,0.25)]",
-      dot: "bg-[var(--gold)]",
       badge: "border-[var(--gold)]/30 bg-[var(--gold)]/5 text-[var(--gold)]",
     };
   }
@@ -1932,7 +1888,6 @@ function getCertTheme(category: string) {
       text: "text-sky-400",
       ring: "ring-sky-400/20",
       glow: "shadow-[0_0_15px_rgba(56,189,248,0.25)]",
-      dot: "bg-sky-400",
       badge: "border-sky-400/30 bg-sky-400/5 text-sky-400",
     };
   }
@@ -1942,7 +1897,6 @@ function getCertTheme(category: string) {
     text: "text-emerald-400",
     ring: "ring-emerald-400/20",
     glow: "shadow-[0_0_15px_rgba(52,211,153,0.25)]",
-    dot: "bg-emerald-400",
     badge: "border-emerald-400/30 bg-emerald-400/5 text-emerald-400",
   };
 }
